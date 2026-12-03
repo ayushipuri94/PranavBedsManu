@@ -7,9 +7,12 @@ export const COUPLE = {
   short: "Pranav & Manu",
   groom: { name: "Pranav", parents: "S/o Lucy Pooja & Group Capt Anil Bhagwanani" },
   bride: { name: "Manu", parents: "D/o Swati & Latesh Agrawal" },
-  // order the two appear in the captain's note
+  // order the two appear in the welcome and the captain's note
   order: ["bride", "groom"],
 };
+
+/** First names in display order, e.g. "Manu & Pranav". */
+export const namesInOrder = () => COUPLE.order.map((k) => COUPLE[k].name).join(" & ");
 
 export const DATES = {
   range: "22 – 24 January 2027",
