@@ -1,7 +1,7 @@
 // Story page: a vertical "flight log" timeline of chapters.
-import { STORY } from "../config/pages.js?v=1795676983";
-import { html, raw, asset } from "../lib/dom.js?v=1795676983";
-import { pageHero } from "./page-hero.js?v=1795676983";
+import { STORY } from "../config/pages.js?v=1796326497";
+import { html, raw, asset } from "../lib/dom.js?v=1796326497";
+import { pageHero } from "./page-hero.js?v=1796326497";
 
 const photo = (c) => {
   if (c.photo === undefined) return "";
@@ -10,8 +10,12 @@ const photo = (c) => {
   return html`<img class="ph" src="${asset("story/" + name, ext)}" alt="${c.title}">`;
 };
 
+// a chapter has either one `text`, or several `parts` (e.g. his version / her version)
+const body = (c) =>
+  c.parts ? c.parts.map((p) => html`<h4>${p.heading}</h4><p>${p.text}</p>`).join("") : html`<p>${c.text}</p>`;
+
 const chapter = (c) =>
-  html`<div class="card"><div class="when">${c.when}</div><h3>${c.title}</h3><p>${c.text}</p>${raw(photo(c))}</div>`;
+  html`<div class="card"><div class="when">${c.when}</div><h3>${c.title}</h3>${raw(body(c))}${raw(photo(c))}</div>`;
 
 export const storyTimeline = () =>
   pageHero(STORY) + html`\n<div class="tl">\n ${STORY.chapters.map((c) => chapter(c) + "\n ")}</div>`;

@@ -1,17 +1,10 @@
-// Travel page: one card per section (venue, flights, trains, stay, help).
-import { TRAVEL } from "../config/pages.js?v=1795676983";
-import { mapsUrl } from "../config/wedding.js?v=1795676983";
-import { html, raw } from "../lib/dom.js?v=1795676983";
-import { pageHero, todo } from "./page-hero.js?v=1795676983";
+// Travel page: every section uses the same info-card template.
+import { TRAVEL } from "../config/pages.js?v=1796326497";
+import { mapsUrl } from "../config/wedding.js?v=1796326497";
+import { pageHero } from "./page-hero.js?v=1796326497";
+import { infoCard } from "./info-card.js?v=1796326497";
 
-const section = (s) => {
-  const heading = s.big ? html`<h2>${s.heading}</h2>` : html`<h3>${s.heading}</h3>`;
-  const button = s.maps
-    ? html`<p class="card-actions"><a class="btn" href="${mapsUrl()}" target="_blank" rel="noopener">${s.button}</a></p>`
-    : "";
-  return html`<div class="card"><div class="kick">${s.kicker}</div>${raw(heading)}\n<p>${s.text}</p>${raw(button)}${raw(
-    s.todo ? "\n" + todo(s.todo) : ""
-  )}</div>\n`;
-};
+// sections with `maps: true` link to the venue on Google Maps
+const toCard = (s) => infoCard({ ...s, href: s.maps ? mapsUrl() : s.href, external: !!s.maps });
 
-export const travelCards = () => pageHero(TRAVEL) + "\n" + TRAVEL.sections.map(section).join("");
+export const travelCards = () => pageHero(TRAVEL) + "\n" + TRAVEL.sections.map(toCard).join("");

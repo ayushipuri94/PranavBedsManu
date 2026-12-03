@@ -1,8 +1,8 @@
 // Events page: every day and event with time, dress code and a note.
-import { DAYS, EVENTS_PAGE as E } from "../config/events.js?v=1795676983";
-import { VENUE, mapsUrl } from "../config/wedding.js?v=1795676983";
-import { html, raw } from "../lib/dom.js?v=1795676983";
-import { pageHero, todo } from "./page-hero.js?v=1795676983";
+import { DAYS, EVENTS_PAGE as E } from "../config/events.js?v=1796326497";
+import { VENUE, mapsUrl } from "../config/wedding.js?v=1796326497";
+import { html, raw } from "../lib/dom.js?v=1796326497";
+import { pageHero } from "./page-hero.js?v=1796326497";
 
 const eventCard = (ev) => html`<div class="card ev"><div class="time">${ev.time}</div><div><h3>${ev.name}</h3>${
   ev.dress ? raw(html`<div class="dc"><b>${E.dressLabel}</b> ${ev.dress}</div>`) : ""
@@ -17,8 +17,7 @@ export function eventList() {
   const sub = html`<p class="sub">All events are at <b>${VENUE.name}</b>, ${VENUE.address}</p>`;
   return (
     pageHero({ kicker: E.kicker, title: E.title, extra: "\n" + sub + "\n" + actions }) +
-    DAYS.map(daySection).join("") +
-    todo(E.todo)
+    DAYS.map(daySection).join("")
   );
 }
 

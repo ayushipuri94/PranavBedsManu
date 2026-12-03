@@ -9,8 +9,13 @@ export const STORY = {
   sub: "How Pranav & Manu found each other",
   // photo: put an image in assets/story/ and write its file name, e.g. "first-date.jpg"
   chapters: [
-    { when: "Departure · [year]", title: "How we met", text: "[A few lines about where and how you first met.]", photo: "" },
-    { when: "Cruising · [year]", title: "Falling for each other", text: "[A favourite memory, trip or inside joke.]", photo: "" },
+    { when: "Met", title: "A slightly chaotic beginning", photo: "",
+      text: "Set up by an overly invested mutual friend, their first proper meeting was on a shared ride to the airport. They were running late, Manu was getting anxious, and Pranav somehow managed to calm her down with ease. Little did she know that her calm in the chaos would become her favourite travel companion." },
+    { when: "Falling", title: "Different in many ways, perfect in their own little ways", photo: "",
+      parts: [
+        { heading: "Pranav's version", text: "[Pranav's side of the story.]" },
+        { heading: "Manu's version", text: "Manu, on the other hand, fell for how effortlessly Pranav could make her laugh, even when things were far from going to plan. His ability to adapt to almost anything (a useful skill, given how fixed she can be!), emotional maturity and knack for keeping things light made her realise that life was simply more fun with him around." },
+      ] },
     { when: "The question · [year]", title: "The proposal", text: "[Where and how the proposal happened.]", photo: "" },
     { when: "Landing · 24 January 2027", title: "Forever begins",
       text: "Pranav & Manu tie the knot at Suraburdi Meadows, Nagpur, with the people they love most around them." },
@@ -22,17 +27,19 @@ export const TRAVEL = {
   title: "Travel & Stay",
   sub: "Getting to Suraburdi Meadows, Nagpur",
   sections: [
-    { kicker: "Destination", heading: "Suraburdi Meadows", big: true,
+    { kicker: "Destination", heading: "Suraburdi Meadows",
       text: "A lakeside resort on the Nagpur–Amravati highway, about 13 km from Nagpur city. All celebrations happen here.",
       button: "Open in Google Maps", maps: true },
     { kicker: "By air", heading: "Dr. Babasaheb Ambedkar International Airport (NAG)",
       text: "Nagpur's airport is in Sonegaon, about 8 km southwest of the city centre, with direct flights from most major Indian cities. From the airport, take a cab to the venue." },
     { kicker: "By train", heading: "Nagpur Junction (NGP)",
       text: "The city's main railway station, well connected across India. Cabs and autos are available outside the station." },
-    { kicker: "Where to stay", heading: "Accommodation",
-      text: "[Room block / hotel details: name, booking code, check-in dates.]",
-      todo: "Send me the hotel or room-block details and I'll fill this in." },
-    { kicker: "Need help?", heading: "Travel desk", text: "[Contact name & phone for pickups and travel questions.]" },
+    { kicker: "Where to stay", heading: "Suraburdi Meadows",
+      text: "Guests stay right at the venue, so every celebration is just a short walk from your room.",
+      button: "Open in Google Maps", maps: true },
+    { kicker: "Need help?", heading: "Travel desk",
+      text: "For pickups, directions or any travel questions, reach Sanket on 8600001921.",
+      button: "Call Sanket", href: "tel:+918600001921" },
   ],
 };
 

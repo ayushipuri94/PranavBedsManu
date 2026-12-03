@@ -1,6 +1,6 @@
 // Boarding-pass card for one day of the itinerary (used on the invitation).
-import { html, raw } from "../lib/dom.js?v=1795676983";
-import { LEG_LABEL } from "../config/events.js?v=1795676983";
+import { html, raw } from "../lib/dom.js?v=1796326497";
+import { LEG_LABEL } from "../config/events.js?v=1796326497";
 
 function rows(day) {
   return day.events.map((ev) =>

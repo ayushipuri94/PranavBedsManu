@@ -47,7 +47,6 @@ export const EVENTS_PAGE = {
   directions: "Directions",
   print: "Print this page",
   dressLabel: "Dress code:",
-  todo: "Dress codes are my suggestions. Tell me the real ones and I'll update them.",
 };
 
 export const LEG_LABEL = (i) => `Itinerary · Leg ${["I", "II", "III", "IV", "V", "VI"][i] ?? i + 1}`;

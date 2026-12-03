@@ -5,8 +5,10 @@
 
 export const COUPLE = {
   short: "Pranav & Manu",
-  groom: { name: "Pranav Bhagwanani", parents: "S/o Lucy Pooja & Group Capt Anil Bhagwanani" },
-  bride: { name: "Manu Latesh Agrawal", parents: "D/o Swati & Latesh Agrawal" },
+  groom: { name: "Pranav", parents: "S/o Lucy Pooja & Group Capt Anil Bhagwanani" },
+  bride: { name: "Manu", parents: "D/o Swati & Latesh Agrawal" },
+  // order the two appear in the captain's note
+  order: ["bride", "groom"],
 };
 
 export const DATES = {
