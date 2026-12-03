@@ -1,12 +1,16 @@
 // Boarding-pass card for one day of the itinerary (used on the invitation).
-import { html, raw } from "../lib/dom.js?v=1796326618";
-import { LEG_LABEL } from "../config/events.js?v=1796326618";
+import { html, raw } from "../lib/dom.js?v=1796330704";
+import { LEG_LABEL } from "../config/events.js?v=1796330704";
+
+/** Event name, split onto the lines given in config (each line kept whole). */
+export const eventName = (ev) =>
+  ev.lines ? ev.lines.map((l) => html`<span class="line">${l}</span>`).join("<br>") : html`${ev.name}`;
 
 function rows(day) {
   return day.events.map((ev) =>
     ev.inItinerary === false
       ? ev.itineraryNote ? html`<div class="row"><span class="small">${ev.itineraryNote}</span></div>` : ""
-      : html`<div class="row"><span class="ev">${ev.name}</span><span class="t">${ev.time}</span></div>`
+      : html`<div class="row"><span class="ev">${raw(eventName(ev))}</span><span class="t">${ev.time}</span></div>`
   );
 }
 

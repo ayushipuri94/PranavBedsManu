@@ -17,3 +17,4 @@
   .card{box-shadow:none;border:1px solid #ccc;break-inside:avoid}
   .wrap{padding:1rem}
 }
+.line{white-space:nowrap}

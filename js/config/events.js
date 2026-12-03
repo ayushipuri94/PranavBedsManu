@@ -6,6 +6,7 @@
 //  leg        : heading on the invitation's boarding pass
 //  inItinerary: false hides an event from the boarding pass (still on Events page)
 //  rsvp       : false leaves it out of the RSVP checkboxes
+//  lines      : optional way to split a long name across lines
 // ─────────────────────────────────────────────────────────────
 
 export const DAYS = [
@@ -23,7 +24,7 @@ export const DAYS = [
     weekday: "Saturday", day: "23", month: "JAN", date: "23 January 2027",
     leg: "Cruising altitude",
     events: [
-      { time: "12:00 PM", name: "Carnival & Pool Party", dress: "Bright & breezy",
+      { time: "12:00 PM", name: "Carnival & Pool Party", lines: ["Carnival &", "Pool Party"], dress: "Bright & breezy",
         note: "Colourful casuals and sunglasses. Bring swimwear for the pool." },
       { time: "7:00 PM", name: "Reception", dress: "Glam / Indo-western",
         note: "Cocktail gowns, sarees, sherwanis or sharp suits." },

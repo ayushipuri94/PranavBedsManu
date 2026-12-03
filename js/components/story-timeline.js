@@ -1,7 +1,7 @@
 // Story page: a vertical "flight log" timeline of chapters.
-import { STORY } from "../config/pages.js?v=1796326618";
-import { html, raw, asset } from "../lib/dom.js?v=1796326618";
-import { pageHero } from "./page-hero.js?v=1796326618";
+import { STORY } from "../config/pages.js?v=1796330704";
+import { html, raw, asset } from "../lib/dom.js?v=1796330704";
+import { pageHero } from "./page-hero.js?v=1796330704";
 
 const photo = (c) => {
   if (c.photo === undefined) return "";

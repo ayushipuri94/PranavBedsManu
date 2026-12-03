@@ -51,3 +51,4 @@ body.dark .btn:hover{color:#06255e}
 }
 @media (min-width:761px){ .card{max-width:clamp(30rem,38vw,44rem)} }
 @media (prefers-reduced-motion:reduce){ .card{transition:none;opacity:1;transform:none} }
+.line{white-space:nowrap}
