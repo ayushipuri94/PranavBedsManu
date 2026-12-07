@@ -1,9 +1,9 @@
 // Fits the painting to the screen and sizes every sprite.
 // Results are written onto the shared scene state `S`.
-import { PANEL, MANU, SPRITES } from "../config/scene.js?v=1796628149";
-import { LAYOUT as L } from "../config/motion.js?v=1796628149";
-import { clamp } from "../lib/math.js?v=1796628149";
-import { $, css } from "../lib/dom.js?v=1796628149";
+import { PANEL, MANU, SPRITES } from "../config/scene.js?v=1796628626";
+import { LAYOUT as L } from "../config/motion.js?v=1796628626";
+import { clamp } from "../lib/math.js?v=1796628626";
+import { $, css } from "../lib/dom.js?v=1796628626";
 
 const sizeOf = (id) => SPRITES.find((s) => s.id === id).size;
 

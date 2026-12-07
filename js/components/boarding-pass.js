@@ -1,6 +1,6 @@
 // Boarding-pass card for one day of the itinerary (used on the invitation).
-import { html, raw } from "../lib/dom.js?v=1796628149";
-import { LEG_LABEL } from "../config/events.js?v=1796628149";
+import { html, raw } from "../lib/dom.js?v=1796628626";
+import { LEG_LABEL } from "../config/events.js?v=1796628626";
 
 /** Event name, split onto the lines given in config (each line kept whole). */
 export const eventName = (ev) =>
