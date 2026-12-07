@@ -29,3 +29,6 @@ a{color:var(--navy)}
   letter-spacing:.06em;text-transform:uppercase;font-size:.82rem;border:0;cursor:pointer}
 .btn:hover{background:#33406a}
 .btn.ghost{background:transparent;color:var(--navy);border:2px solid var(--navy)}
+.btn .ico{width:1.15em;height:1.15em;margin-right:.45em;vertical-align:-.2em}
+.btn-activity{background:#fc5200}
+.btn-activity:hover{background:#e04800}

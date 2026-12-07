@@ -1,8 +1,8 @@
 // Drifting clouds: they move with the scroll and slowly on their own,
 // wrapping around the screen while fully out of view.
-import { CLOUD_ART, CLOUDS } from "../config/scene.js?v=1796631681";
-import { MOTION as M } from "../config/motion.js?v=1796631681";
-import { $, asset } from "../lib/dom.js?v=1796631681";
+import { CLOUD_ART, CLOUDS } from "../config/scene.js?v=1796631780";
+import { MOTION as M } from "../config/motion.js?v=1796631780";
+import { $, asset } from "../lib/dom.js?v=1796631780";
 
 export function createClouds() {
   const holder = $("clouds");
