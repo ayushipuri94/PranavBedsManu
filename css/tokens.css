@@ -21,5 +21,5 @@ body.page{
   --ink:#141a33; --muted:#3a4166; --gold:#b07a5a; --navy:#4a5788; --card:rgba(255,253,247,.88);
   --nav-ink:var(--ink); --nav-active:var(--navy);
   --page-sky:linear-gradient(#a9d8f5 0%,#c9e7f8 45%,#fdf1e6 80%);
-  --meadow:url("../assets/scene/land-day.webp?v=1796802801");
+  --meadow:url("../assets/scene/land-day.webp?v=1796803745");
 }

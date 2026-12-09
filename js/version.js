@@ -1,2 +1,2 @@
 // Cache-busting version. Updated automatically by `node tools/release.mjs`.
-export const VERSION = "1796802801";
+export const VERSION = "1796803745";

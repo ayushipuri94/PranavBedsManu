@@ -57,7 +57,7 @@ export const RSVP = {
   deadline: "20th December",
   // Google Sheet that receives replies: paste the Apps Script "Web app" URL here
   // (setup steps are at the top of tools/rsvp-sheet.gs)
-  sheetUrl: "",
+  sheetUrl: "https://script.google.com/macros/s/AKfycbx4Qam-EVuSOdLuWKYpq2T3Kgc4BjCAmjCX-xpC07yk96TqUS58I35ht3L_xspwhxr5/exec",
   labels: {
     name: "Your name(s)", namePlaceholder: "e.g. Riya & Arjun Sharma",
     phone: "Phone number (so we can coordinate)", phonePlaceholder: "e.g. +91 98123 45678",
