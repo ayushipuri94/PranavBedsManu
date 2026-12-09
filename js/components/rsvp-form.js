@@ -1,11 +1,11 @@
 // RSVP form: the fields guests fill in. Sending lives in rsvp-submit.js.
-import { RSVP } from "../config/pages.js?v=1796835661";
-import { DAYS } from "../config/events.js?v=1796835661";
-import { html, raw } from "../lib/dom.js?v=1796835661";
-import { pageHero, todo } from "./page-hero.js?v=1796835661";
+import { RSVP } from "../config/pages.js?v=1796836295";
+import { DAYS } from "../config/events.js?v=1796836295";
+import { html, raw } from "../lib/dom.js?v=1796836295";
+import { pageHero, todo } from "./page-hero.js?v=1796836295";
 
 const L = RSVP.labels;
-// events guests can RSVP for, with their day (date + time shown in front of the name)
+// events guests can RSVP for, with their day (name on the left, date + time on the right)
 const rsvpList = () =>
   DAYS.flatMap((d) => d.events.map((e) => ({ ...e, day: d }))).filter((e) => e.rsvp !== false);
 export const rsvpEvents = () => rsvpList().map((e) => e.name);
@@ -13,7 +13,7 @@ const date = (d) => `${d.day} ${d.month[0]}${d.month.slice(1).toLowerCase()}`; /
 
 const row = (label, field) => html`<div class="row"><label class="t">${label}</label>${raw(field)}</div>`;
 const choice = (value) => html`<label><input type="radio" name="coming" value="${value}"${raw(value === L.yes ? " required" : "")}><span>${value}</span></label>`;
-const check = (e) => html`<label><input type="checkbox" name="ev" value="${e.name}" checked><span class="date"><b>${e.day.weekday.slice(0, 3)} ${date(e.day)}</b>${e.time}</span><span class="nm">${e.name}</span></label>`;
+const check = (e) => html`<label><input type="checkbox" name="ev" value="${e.name}" checked><span class="nm">${e.name}</span><span class="date"><b>${e.day.weekday.slice(0, 3)} ${date(e.day)}</b>${e.time}</span></label>`;
 
 export function rsvpForm() {
   const fields = [

@@ -1,9 +1,9 @@
 // Events page: every day and event with time, dress code and a note.
-import { DAYS, EVENTS_PAGE as E } from "../config/events.js?v=1796835661";
-import { VENUE, mapsUrl } from "../config/wedding.js?v=1796835661";
-import { html, raw } from "../lib/dom.js?v=1796835661";
-import { eventName } from "./boarding-pass.js?v=1796835661";
-import { pageHero } from "./page-hero.js?v=1796835661";
+import { DAYS, EVENTS_PAGE as E } from "../config/events.js?v=1796836295";
+import { VENUE, mapsUrl } from "../config/wedding.js?v=1796836295";
+import { html, raw } from "../lib/dom.js?v=1796836295";
+import { eventName } from "./boarding-pass.js?v=1796836295";
+import { pageHero } from "./page-hero.js?v=1796836295";
 
 const eventCard = (ev) => html`<div class="card ev"><div class="time">${ev.time}</div><div><h3>${raw(eventName(ev))}</h3>${
   ev.dress ? raw(html`<div class="dc"><b>${E.dressLabel}</b> ${ev.dress}</div>`) : ""
