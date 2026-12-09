@@ -2,9 +2,9 @@
 // Top of page → "Scroll to take off ⌄"; while scrolling → a small ⌄ button that keeps
 // nudging people down; at the end → "RSVP now" link. On wide screens it lines up with
 // the cards' column (the welcome card), not the middle of the screen.
-import { INVITE } from "../config/wedding.js?v=1796808205";
-import { html, raw } from "../lib/dom.js?v=1796808205";
-import { ICONS } from "../lib/icons.js?v=1796808205";
+import { INVITE } from "../config/wedding.js?v=1796808592";
+import { html, raw } from "../lib/dom.js?v=1796808592";
+import { ICONS } from "../lib/icons.js?v=1796808592";
 
 const C = INVITE.cue;
 const TOP = 60;        // px scrolled before the start cue hides
