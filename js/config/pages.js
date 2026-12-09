@@ -66,7 +66,7 @@ export const RSVP = {
     coming: "Will you be boarding?", yes: "Yes, joyfully!", no: "Sadly, can't make it",
     guests: "Number of guests", events: "Which events?",
     note: "A note for the couple (optional)",
-    send: "Send RSVP", sending: "Sending…", sendDisabled: "RSVP opens soon",
+    send: "Send RSVP", sending: "Sending…", sent: "RSVP sent", sendDisabled: "RSVP opens soon",
     done: "Thank you! Your RSVP is in. We'll be in touch on your phone to coordinate.",
     failed: "Something went wrong. Please try again in a moment.",
     todo: "Paste the Google Sheet web-app URL into js/config/pages.js → RSVP.sheetUrl (see tools/rsvp-sheet.gs).",

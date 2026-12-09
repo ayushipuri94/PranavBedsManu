@@ -1,8 +1,8 @@
 // RSVP form: the fields guests fill in. Sending lives in rsvp-submit.js.
-import { RSVP } from "../config/pages.js?v=1796804490";
-import { DAYS } from "../config/events.js?v=1796804490";
-import { html, raw } from "../lib/dom.js?v=1796804490";
-import { pageHero, todo } from "./page-hero.js?v=1796804490";
+import { RSVP } from "../config/pages.js?v=1796804883";
+import { DAYS } from "../config/events.js?v=1796804883";
+import { html, raw } from "../lib/dom.js?v=1796804883";
+import { pageHero, todo } from "./page-hero.js?v=1796804883";
 
 const L = RSVP.labels;
 export const rsvpEvents = () => DAYS.flatMap((d) => d.events).filter((e) => e.rsvp !== false).map((e) => e.name);
@@ -14,7 +14,7 @@ const check = (name) => html`<label><input type="checkbox" name="ev" value="${na
 export function rsvpForm() {
   const fields = [
     row(L.name, html`<input type="text" name="name" required autocomplete="name" placeholder="${L.namePlaceholder}">`),
-    row(L.phone, html`<input type="tel" name="phone" required autocomplete="tel" inputmode="tel" pattern="[0-9+()\\-\\s]{7,}" placeholder="${L.phonePlaceholder}">`),
+    row(L.phone, html`<input type="tel" name="phone" required autocomplete="tel" inputmode="tel" pattern="[\\d\\s\\(\\)\\+\\-]{7,}" placeholder="${L.phonePlaceholder}">`),
     row(L.coming, html`<div class="yn">${[L.yes, L.no].map(choice)}</div>`),
     row(L.guests, html`<input type="number" name="guests" min="1" max="${RSVP.maxGuests}" value="1">`),
     row(L.events, html`<div class="chk">${rsvpEvents().map(check)}</div>`),

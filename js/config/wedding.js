@@ -36,8 +36,10 @@ export const INVITE = {
     tag: "Flight 6E \u00a0·\u00a0 Now Boarding",
     title: "Welcome aboard",
     lead: "You are invited to the wedding of",
-    hint: "Scroll to take off",
   },
+  // Bouncing pill pinned to the bottom of the screen: shown at the very top,
+  // hidden while scrolling, and back at the end as a link to the RSVP page.
+  cue: { start: "Scroll to take off", end: "RSVP now", endHref: "rsvp.html" },
   captain: {
     blessing: "॥ श्री गणेशाय नमः ॥",
     tag: "A note from the captain",

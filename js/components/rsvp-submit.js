@@ -1,7 +1,8 @@
 // RSVP sending: posts the answers to the Google Sheet web app (RSVP.sheetUrl).
 // The sheet gets one column per field and one Yes/No column per event (easy to filter).
-import { RSVP } from "../config/pages.js?v=1796804490";
-import { rsvpEvents } from "./rsvp-form.js?v=1796804490";
+import { RSVP } from "../config/pages.js?v=1796804883";
+import { rsvpEvents } from "./rsvp-form.js?v=1796804883";
+import { ICONS } from "../lib/icons.js?v=1796804883";
 
 const L = RSVP.labels;
 const C = RSVP.columns;
@@ -35,9 +36,12 @@ export function wireRsvp(form) {
     try {
       await send(toRow(form));
       form.querySelectorAll(".row").forEach((r) => (r.hidden = true));
-      btn.hidden = true;
+      btn.innerHTML = `${ICONS.send}<span></span>`;
+      btn.querySelector("span").textContent = L.sent;
+      btn.classList.add("sent");
       status.textContent = L.done;
-    } catch {
+    } catch (err) {
+      console.error("RSVP send failed", err);
       btn.disabled = false; btn.textContent = L.send; status.textContent = L.failed;
     }
   });

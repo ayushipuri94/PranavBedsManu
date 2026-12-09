@@ -1,9 +1,9 @@
 // The text cards that scroll over the animated scene on the invitation page.
-import { COUPLE, DATES, VENUE, INVITE, mapsUrl, namesInOrder } from "../config/wedding.js?v=1796804490";
-import { DAYS } from "../config/events.js?v=1796804490";
-import { html, raw } from "../lib/dom.js?v=1796804490";
-import { boardingPass } from "./boarding-pass.js?v=1796804490";
-import { countdownMarkup } from "./countdown.js?v=1796804490";
+import { COUPLE, DATES, VENUE, INVITE, mapsUrl, namesInOrder } from "../config/wedding.js?v=1796804883";
+import { DAYS } from "../config/events.js?v=1796804883";
+import { html, raw } from "../lib/dom.js?v=1796804883";
+import { boardingPass } from "./boarding-pass.js?v=1796804883";
+import { countdownMarkup } from "./countdown.js?v=1796804883";
 
 const ORNAMENT = `<svg class="orn" viewBox="0 0 140 14" fill="none" stroke="currentColor"><path d="M0 7h55M85 7h55"/><path d="M70 1l6 6-6 6-6-6z" fill="currentColor"/></svg>`;
 
@@ -17,8 +17,7 @@ const welcome = () => {
       <p class="lead lead-gap">${w.lead}</p>
       <div class="names">${namesInOrder()}</div>
       ${raw(ORNAMENT)}
-      <p class="meta">${DATES.range}<br>${VENUE.name} · ${VENUE.city}</p>
-      <div class="hint">${w.hint}</div>`, ` id="welcome"`);
+      <p class="meta">${DATES.range}<br>${VENUE.name} · ${VENUE.city}</p>`, ` id="welcome"`);
 };
 
 const person = (p) => html`<div class="person"><div class="nm">${p.name}</div><div class="par">${p.parents}</div></div>`;

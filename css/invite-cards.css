@@ -11,7 +11,7 @@ body.dark{--fg:var(--night-fg);--fg2:var(--night-fg2);--acc:var(--night-acc);--g
 
 .tag{display:block;font-size:.82rem;letter-spacing:.2em;font-weight:700;text-transform:uppercase;margin-bottom:.9rem}
 .tag-gap{margin-top:.9rem}
-.card .tag,.card .hint,.card .orn,.card .hindi{color:var(--acc)}
+.card .tag,.card .orn,.card .hindi{color:var(--acc)}
 
 /* the couple + parents (captain's note) */
 .person{margin:.6rem 0}
