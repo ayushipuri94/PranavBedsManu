@@ -1,8 +1,8 @@
 // Travel page: every section uses the same info-card template.
-import { TRAVEL } from "../config/pages.js?v=1796835634";
-import { mapsUrl } from "../config/wedding.js?v=1796835634";
-import { pageHero } from "./page-hero.js?v=1796835634";
-import { infoCard } from "./info-card.js?v=1796835634";
+import { TRAVEL } from "../config/pages.js?v=1796835661";
+import { mapsUrl } from "../config/wedding.js?v=1796835661";
+import { pageHero } from "./page-hero.js?v=1796835661";
+import { infoCard } from "./info-card.js?v=1796835661";
 
 // sections with `maps: true` link to the venue on Google Maps
 const toCard = (s) => infoCard({ ...s, href: s.maps ? mapsUrl() : s.href });

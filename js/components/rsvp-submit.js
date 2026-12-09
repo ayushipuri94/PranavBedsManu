@@ -1,8 +1,8 @@
 // RSVP sending: posts the answers to the Google Sheet web app (RSVP.sheetUrl).
 // The sheet gets one column per field and one Yes/No column per event (easy to filter).
-import { RSVP } from "../config/pages.js?v=1796835634";
-import { rsvpEvents } from "./rsvp-form.js?v=1796835634";
-import { ICONS } from "../lib/icons.js?v=1796835634";
+import { RSVP } from "../config/pages.js?v=1796835661";
+import { rsvpEvents } from "./rsvp-form.js?v=1796835661";
+import { ICONS } from "../lib/icons.js?v=1796835661";
 
 const L = RSVP.labels;
 const C = RSVP.columns;
