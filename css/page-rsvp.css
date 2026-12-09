@@ -15,8 +15,8 @@ input[type=text],input[type=tel],input[type=number],textarea,select{width:100%;p
 .btn.sent,.btn.sent:hover{background:var(--navy);cursor:default;opacity:1}
 .btn.sent .ico{animation:fly-in .7s cubic-bezier(.2,.8,.3,1.2)}
 @keyframes fly-in{from{transform:translate(-14px,10px) rotate(-20deg);opacity:0}to{transform:none;opacity:1}}
-/* event checkboxes: [✓] Event name ……… | Fri 22 Jan / 8:00 PM */
+/* event checkboxes: [✓] Event name ……… Fri 22 Jan / 8:00 PM (time under the date) */
 .chk label .nm{flex:1}
-.chk label .date{display:flex;flex-direction:column;align-items:flex-start;width:6.4rem;flex:none;padding-left:.7rem;border-left:1.5px dashed #c9d3e6;
+.chk label .date{display:flex;flex-direction:column;align-items:flex-start;width:6.4rem;flex:none;padding-left:.7rem;
   font-size:.75rem;font-weight:600;color:var(--muted);line-height:1.3;white-space:nowrap}
 .chk label .date b{color:var(--navy);font-size:.8rem}

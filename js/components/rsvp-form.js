@@ -1,8 +1,8 @@
 // RSVP form: the fields guests fill in. Sending lives in rsvp-submit.js.
-import { RSVP } from "../config/pages.js?v=1796836395";
-import { DAYS } from "../config/events.js?v=1796836395";
-import { html, raw } from "../lib/dom.js?v=1796836395";
-import { pageHero, todo } from "./page-hero.js?v=1796836395";
+import { RSVP } from "../config/pages.js?v=1796836439";
+import { DAYS } from "../config/events.js?v=1796836439";
+import { html, raw } from "../lib/dom.js?v=1796836439";
+import { pageHero, todo } from "./page-hero.js?v=1796836439";
 
 const L = RSVP.labels;
 // events guests can RSVP for, with their day (name on the left, date + time on the right)

@@ -1,8 +1,8 @@
 // Info card: kicker, big heading, text, optional footnote and buttons.
 // The look of the Travel page's "Destination" panel, reusable anywhere.
-import { html, raw } from "../lib/dom.js?v=1796836395";
-import { ICONS } from "../lib/icons.js?v=1796836395";
-import { todo } from "./page-hero.js?v=1796836395";
+import { html, raw } from "../lib/dom.js?v=1796836439";
+import { ICONS } from "../lib/icons.js?v=1796836439";
+import { todo } from "./page-hero.js?v=1796836439";
 
 const isExternal = (href) => /^https?:/.test(href);
 
