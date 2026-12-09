@@ -2,9 +2,9 @@
 // Top of page → "Scroll to take off ⌄"; while scrolling → a small ⌄ button that keeps
 // nudging people down; at the end → "RSVP now" link. On wide screens it lines up with
 // the cards' column (the welcome card), not the middle of the screen.
-import { INVITE } from "../config/wedding.js?v=1796805603";
-import { html, raw } from "../lib/dom.js?v=1796805603";
-import { ICONS } from "../lib/icons.js?v=1796805603";
+import { INVITE } from "../config/wedding.js?v=1796805739";
+import { html, raw } from "../lib/dom.js?v=1796805739";
+import { ICONS } from "../lib/icons.js?v=1796805739";
 
 const C = INVITE.cue;
 const TOP = 60;        // px scrolled before the start cue hides
@@ -36,11 +36,15 @@ export function startScrollCue() {
   };
   addEventListener("scroll", () => { if (!queued) { queued = true; requestAnimationFrame(update); } }, { passive: true });
   // line up with the cards' column (centre of the welcome card)
+  // (phones: the cards are centred, so CSS simply centres the cue on the screen)
+  const wide = matchMedia("(min-width: 761px)");
   const align = () => {
     const card = document.querySelector("#welcome .card");
-    if (card) { const r = card.getBoundingClientRect(); el.style.left = `${r.left + r.width / 2}px`; }
+    el.style.left = wide.matches && card ? `${card.getBoundingClientRect().left + card.offsetWidth / 2}px` : "";
   };
   addEventListener("resize", () => { align(); update(); });
+  addEventListener("load", align);
+  document.fonts?.ready.then(align);
   align();
   el.addEventListener("click", (e) => { if (el.dataset.mode !== "end") { e.preventDefault(); scrollBy({ top: innerHeight * 0.8, behavior: "smooth" }); } });
   update();

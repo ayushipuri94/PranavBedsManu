@@ -1,5 +1,5 @@
 // Centred heading block used at the top of the Story, Events, Travel and RSVP pages.
-import { html, raw } from "../lib/dom.js?v=1796805603";
+import { html, raw } from "../lib/dom.js?v=1796805739";
 
 export const pageHero = ({ kicker, title, sub, extra = "" }) =>
   html`<div class="hero"><div class="kick">${kicker}</div><h1>${title}</h1>${

@@ -52,3 +52,13 @@ body.dark .btn:hover{color:#06255e}
 @media (min-width:761px){ .card{max-width:clamp(30rem,38vw,44rem)} }
 @media (prefers-reduced-motion:reduce){ .card{transition:none;opacity:1;transform:none} }
 .line{white-space:nowrap}
+/* small phones (< 380px): compact cards + boarding passes so nothing is wider than the screen */
+@media (max-width:379px){
+  .card{padding:2rem 1rem}
+  .pass .stub{min-width:62px;padding:.8rem .45rem}
+  .pass .stub .d{font-size:1.9rem}
+  .pass .body{padding:.6rem .7rem}
+  .pass .row{gap:.5rem}
+  .pass .ev{font-size:1rem}
+  .pass .t{font-size:.9rem;letter-spacing:.02em}
+}

@@ -1,5 +1,5 @@
 // Live countdown boxes (days / hours / minutes / seconds).
-import { html } from "../lib/dom.js?v=1796805603";
+import { html } from "../lib/dom.js?v=1796805739";
 
 export const countdownMarkup = (units) =>
   html`<div class="countdown">${units.map((u) => html`<div class="cd"><b>0</b><small>${u}</small></div>`)}</div>`;

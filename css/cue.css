@@ -11,6 +11,7 @@
 .cue[data-mode="mid"] .ico{width:22px;height:22px}
 @keyframes cue-bounce{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,-9px)}}
 @media (max-width:760px){
+  .cue{left:50%!important}
   .cue{font-size:.66rem;letter-spacing:.12em;padding:.55rem .95rem;gap:.35rem;bottom:calc(14px + env(safe-area-inset-bottom))}
   .cue[data-mode="mid"]{width:38px;height:38px}
   .cue[data-mode="mid"] .ico{width:19px;height:19px}
