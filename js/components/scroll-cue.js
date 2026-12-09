@@ -1,8 +1,8 @@
 // Bouncing pill pinned to the bottom of the invitation page.
 // Top of page → "Scroll to take off"; while scrolling → hidden; at the end → "RSVP now" link.
-import { INVITE } from "../config/wedding.js?v=1796804883";
-import { html, raw } from "../lib/dom.js?v=1796804883";
-import { ICONS } from "../lib/icons.js?v=1796804883";
+import { INVITE } from "../config/wedding.js?v=1796805119";
+import { html, raw } from "../lib/dom.js?v=1796805119";
+import { ICONS } from "../lib/icons.js?v=1796805119";
 
 const C = INVITE.cue;
 const TOP = 60;        // px scrolled before the start cue hides

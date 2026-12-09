@@ -12,6 +12,6 @@ input[type=text],input[type=tel],input[type=number],textarea,select{width:100%;p
 .help{margin-top:.6rem}
 #status:not(:empty){font-weight:600;color:var(--navy)}
 /* After sending: button turns into a "RSVP sent" badge with a paper plane that flies in */
-.btn.sent,.btn.sent:hover{background:#2f7a5a;cursor:default;opacity:1}
+.btn.sent,.btn.sent:hover{background:var(--navy);cursor:default;opacity:1}
 .btn.sent .ico{animation:fly-in .7s cubic-bezier(.2,.8,.3,1.2)}
 @keyframes fly-in{from{transform:translate(-14px,10px) rotate(-20deg);opacity:0}to{transform:none;opacity:1}}

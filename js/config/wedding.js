@@ -59,9 +59,9 @@ export const INVITE = {
 // title = browser-tab title for that page.
 export const NAV = [
   { href: "index.html", label: "Invite", title: "Manu & Pranav · Welcome Aboard" },
-  { href: "story.html", label: "Story", title: "Our Story · Manu & Pranav" },
+  { href: "story.html", label: "Our Story", title: "Our Story · Manu & Pranav" },
   { href: "events.html", label: "Events", title: "Events · Manu & Pranav" },
-  { href: "travel.html", label: "Travel", title: "Travel & Stay · Manu & Pranav" },
+  { href: "travel.html", label: "Travel", title: "How to get there · Manu & Pranav" },
   { href: "rsvp.html", label: "RSVP", title: "RSVP · Manu & Pranav" },
 ];
 
