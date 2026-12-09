@@ -4,7 +4,6 @@
 .tl .card{position:relative}
 .tl .card::before{content:"✈";position:absolute;left:-1.75rem;top:1.5rem;font-size:1rem;color:var(--navy);background:#e8f4ff;border-radius:50%;
   width:1.6rem;height:1.6rem;display:grid;place-items:center}
-.when{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--gold)}
 .ph{aspect-ratio:16/9;max-height:240px;border-radius:12px;background:#dfe8f2;display:grid;place-items:center;color:#7b88a6;font-size:.85rem;margin-top:.8rem}
 img.ph{width:100%;aspect-ratio:4/5;max-height:560px;object-fit:cover;display:block}
-.tl h4{font-family:var(--font-display);font-style:italic;font-size:1.05rem;color:var(--navy);margin:.8rem 0 .2rem}
+.tl h4{font-family:var(--font-display);font-style:italic;font-size:1.05rem;color:var(--navy);margin:1rem 0 .3rem}

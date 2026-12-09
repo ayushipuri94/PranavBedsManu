@@ -1,7 +1,7 @@
 // Story page: a vertical "flight log" timeline of chapters.
-import { STORY } from "../config/pages.js?v=1796803960";
-import { html, raw, asset } from "../lib/dom.js?v=1796803960";
-import { pageHero } from "./page-hero.js?v=1796803960";
+import { STORY } from "../config/pages.js?v=1796804353";
+import { html, raw, asset } from "../lib/dom.js?v=1796804353";
+import { pageHero } from "./page-hero.js?v=1796804353";
 
 // focus: which part to keep when cropped; ratio: photo shape, e.g. "4/3" for a wide shot (default 4/5)
 const style = (c) => {
@@ -16,12 +16,13 @@ const photo = (c) => {
   return html`<img class="ph" src="${asset("story/" + name, ext)}" alt="${c.title}"${raw(style(c))}>`;
 };
 
+// same layout as the Travel cards: kicker, heading, text
 // a chapter has either one `text`, or several `parts` (e.g. his version / her version)
 const body = (c) =>
   c.parts ? c.parts.map((p) => html`<h4>${p.heading}</h4><p>${p.text}</p>`).join("") : html`<p>${c.text}</p>`;
 
 const chapter = (c) =>
-  html`<div class="card"><div class="when">${c.when}</div><h3>${c.title}</h3>${raw(body(c))}${raw(photo(c))}</div>`;
+  html`<div class="card"><div class="kick">${c.when}</div><h2>${c.title}</h2>${raw(body(c))}${raw(photo(c))}</div>`;
 
 export const storyTimeline = () =>
   pageHero(STORY) + html`\n<div class="tl">\n ${STORY.chapters.map((c) => chapter(c) + "\n ")}</div>`;

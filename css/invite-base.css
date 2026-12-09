@@ -38,3 +38,12 @@ section.final{align-items:flex-start;padding-top:0;min-height:105vh}
   h2{font-size:clamp(2.1rem,2.6vw,3.4rem)}
 }
 @media (prefers-reduced-motion:reduce){.hint{animation:none}}
+/* Short screens (phones held sideways): shrink the welcome block so dates + hint fit */
+@media (min-width:761px) and (max-height:520px){
+  #welcome{padding-top:18vh}
+  h1{font-size:clamp(2rem,8.5vh,3rem)}
+  .names{font-size:clamp(2rem,8.5vh,3rem)}
+  .lead,.meta{font-size:.85rem}
+  .meta{margin-top:.5rem}
+  .hint{margin-top:.6rem}
+}

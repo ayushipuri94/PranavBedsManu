@@ -1,5 +1,5 @@
 // RSVP sending: posts the answers to the Google Sheet web app (RSVP.sheetUrl).
-import { RSVP } from "../config/pages.js?v=1796803960";
+import { RSVP } from "../config/pages.js?v=1796804353";
 
 const L = RSVP.labels;
 
