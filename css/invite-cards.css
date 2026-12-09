@@ -62,3 +62,4 @@ body.dark .btn:hover{color:#06255e}
   .pass .ev{font-size:1rem}
   .pass .t{font-size:.9rem;letter-spacing:.02em}
 }
+.lead-line + .lead-line{margin-top:.55rem}

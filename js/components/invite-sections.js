@@ -1,9 +1,9 @@
 // The text cards that scroll over the animated scene on the invitation page.
-import { COUPLE, DATES, VENUE, INVITE, mapsUrl, namesInOrder } from "../config/wedding.js?v=1796805739";
-import { DAYS } from "../config/events.js?v=1796805739";
-import { html, raw } from "../lib/dom.js?v=1796805739";
-import { boardingPass } from "./boarding-pass.js?v=1796805739";
-import { countdownMarkup } from "./countdown.js?v=1796805739";
+import { COUPLE, DATES, VENUE, INVITE, mapsUrl, namesInOrder } from "../config/wedding.js?v=1796806776";
+import { DAYS } from "../config/events.js?v=1796806776";
+import { html, raw } from "../lib/dom.js?v=1796806776";
+import { boardingPass } from "./boarding-pass.js?v=1796806776";
+import { countdownMarkup } from "./countdown.js?v=1796806776";
 
 const ORNAMENT = `<svg class="orn" viewBox="0 0 140 14" fill="none" stroke="currentColor"><path d="M0 7h55M85 7h55"/><path d="M70 1l6 6-6 6-6-6z" fill="currentColor"/></svg>`;
 
@@ -27,7 +27,7 @@ const captain = () => {
   return card(html`
       <p class="hindi blessing">${c.blessing}</p>
       <span class="tag tag-gap">${c.tag}</span>
-      <p class="lead">${c.lead}</p>
+      ${[c.lead].flat().map((line) => html`<p class="lead lead-line">${line}</p>`)}
       ${raw(person(COUPLE[COUPLE.order[0]]))}
       <div class="with">${c.joiner}</div>
       ${raw(person(COUPLE[COUPLE.order[1]]))}`);

@@ -42,8 +42,13 @@ export const INVITE = {
   cue: { start: "Scroll to take off", end: "RSVP now", endHref: "rsvp.html" },
   captain: {
     blessing: "॥ श्री गणेशाय नमः ॥",
-    tag: "A note from the captain",
-    lead: "With the blessings of our families, we request the pleasure of your company at the wedding of",
+    tag: "A note to our passengers",
+    // each line is its own paragraph
+    lead: [
+      "Ladies and gentlemen,",
+      "We are delighted to embark on our greatest adventure yet.",
+      "Your presence would make this journey even more special as we celebrate the wedding of",
+    ],
     joiner: "with",
   },
   destination: { tag: "Destination", note: "All celebrations take place here", button: "Get directions" },
