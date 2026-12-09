@@ -1,13 +1,19 @@
 // Story page: a vertical "flight log" timeline of chapters.
-import { STORY } from "../config/pages.js?v=1796802572";
-import { html, raw, asset } from "../lib/dom.js?v=1796802572";
-import { pageHero } from "./page-hero.js?v=1796802572";
+import { STORY } from "../config/pages.js?v=1796802685";
+import { html, raw, asset } from "../lib/dom.js?v=1796802685";
+import { pageHero } from "./page-hero.js?v=1796802685";
+
+// focus: which part to keep when cropped; ratio: photo shape, e.g. "4/3" for a wide shot (default 4/5)
+const style = (c) => {
+  const rules = [c.focus && `object-position:${c.focus}`, c.ratio && `aspect-ratio:${c.ratio}`].filter(Boolean);
+  return rules.length ? ` style="${rules.join(";")}"` : "";
+};
 
 const photo = (c) => {
   if (c.photo === undefined) return "";
   if (!c.photo) return `<div class="ph">Photo</div>`;
   const [name, ext] = c.photo.split(/\.(?=[^.]+$)/);
-  return html`<img class="ph" src="${asset("story/" + name, ext)}" alt="${c.title}"${raw(c.focus ? ` style="object-position:${c.focus}"` : "")}>`;
+  return html`<img class="ph" src="${asset("story/" + name, ext)}" alt="${c.title}"${raw(style(c))}>`;
 };
 
 // a chapter has either one `text`, or several `parts` (e.g. his version / her version)

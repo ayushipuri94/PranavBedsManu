@@ -9,10 +9,11 @@ export const STORY = {
   sub: "How Pranav & Manu found each other",
   // photo: put an image in assets/story/ and write its file name, e.g. "first-date.jpg"
   // focus: which part of the photo to keep when it's cropped ("50% 30%" = centre, upper third)
+  // ratio: photo shape, "4/5" tall (default) or "4/3" for wide shots
   chapters: [
-    { when: "Met", title: "A slightly chaotic beginning", photo: "",
+    { when: "Met", title: "A slightly chaotic beginning", photo: "met.webp", focus: "50% 40%",
       text: "Set up by an overly invested mutual friend, their first proper meeting was on a shared ride to the airport. They were running late, Manu was getting anxious, and Pranav somehow managed to calm her down with ease. Little did she know that her calm in the chaos would become her favourite travel companion." },
-    { when: "Falling", title: "Different in many ways, perfect in their own little ways", photo: "falling.webp", focus: "50% 35%",
+    { when: "Falling", title: "Different in many ways, perfect in their own little ways", photo: "falling.webp", ratio: "4/3", focus: "50% 50%",
       parts: [
         { heading: "Pranav's version", text: "Life with Manu feels really peaceful. I love how we complement each other and keep each other balanced. She's genuinely understanding (maybe that's why she laughs at 90% of my jokes) and I love that she's willing to try out my hobbies. Honestly, the real reason I fell for her has to be the day I saw her on my Strava feed (yes, I made her join)." },
         { heading: "Manu's version", text: "Manu, on the other hand, fell for how effortlessly Pranav could make her laugh, even when things were far from going to plan. His ability to adapt to almost anything (a useful skill, given how fixed she can be!), emotional maturity and knack for keeping things light made her realise that life was simply more fun with him around." },
