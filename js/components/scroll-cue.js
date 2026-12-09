@@ -1,8 +1,10 @@
 // Bouncing pill pinned to the bottom of the invitation page.
-// Top of page → "Scroll to take off"; while scrolling → hidden; at the end → "RSVP now" link.
-import { INVITE } from "../config/wedding.js?v=1796805119";
-import { html, raw } from "../lib/dom.js?v=1796805119";
-import { ICONS } from "../lib/icons.js?v=1796805119";
+// Top of page → "Scroll to take off ⌄"; while scrolling → a small ⌄ button that keeps
+// nudging people down; at the end → "RSVP now" link. On wide screens it lines up with
+// the cards' column (the welcome card), not the middle of the screen.
+import { INVITE } from "../config/wedding.js?v=1796805381";
+import { html, raw } from "../lib/dom.js?v=1796805381";
+import { ICONS } from "../lib/icons.js?v=1796805381";
 
 const C = INVITE.cue;
 const TOP = 60;        // px scrolled before the start cue hides
@@ -13,24 +15,33 @@ export function startScrollCue() {
   el.className = "cue";
   document.body.append(el);
   const start = html`<span>${C.start}</span>${raw(ICONS.down)}`;
+  const mid = ICONS.down;
   const end = html`<span>${C.end}</span>${raw(ICONS.send)}`;
+  const content = { start, mid, end };
 
   const set = (mode) => {
     if (el.dataset.mode === mode) return;
     el.dataset.mode = mode;
-    if (mode === "start") { el.innerHTML = start; el.removeAttribute("href"); }
-    if (mode === "end") { el.innerHTML = end; el.href = C.endHref; }
-    el.classList.toggle("on", mode !== "off");
+    el.innerHTML = content[mode];
+    if (mode === "end") el.href = C.endHref; else el.removeAttribute("href");
+    el.setAttribute("aria-label", mode === "end" ? C.end : C.start);
+    el.classList.add("on");
   };
 
   let queued = false;
   const update = () => {
     queued = false;
     const y = scrollY, max = document.documentElement.scrollHeight - innerHeight;
-    set(y < TOP ? "start" : y > max - innerHeight * END ? "end" : "off");
+    set(y < TOP ? "start" : y > max - innerHeight * END ? "end" : "mid");
   };
   addEventListener("scroll", () => { if (!queued) { queued = true; requestAnimationFrame(update); } }, { passive: true });
-  addEventListener("resize", update);
-  el.addEventListener("click", (e) => { if (el.dataset.mode === "start") { e.preventDefault(); scrollBy({ top: innerHeight * 0.8, behavior: "smooth" }); } });
+  // line up with the cards' column (centre of the welcome card)
+  const align = () => {
+    const card = document.querySelector("#welcome .card");
+    if (card) { const r = card.getBoundingClientRect(); el.style.left = `${r.left + r.width / 2}px`; }
+  };
+  addEventListener("resize", () => { align(); update(); });
+  align();
+  el.addEventListener("click", (e) => { if (el.dataset.mode !== "end") { e.preventDefault(); scrollBy({ top: innerHeight * 0.8, behavior: "smooth" }); } });
   update();
 }

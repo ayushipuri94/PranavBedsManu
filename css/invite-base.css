@@ -18,6 +18,7 @@ h2{font-family:var(--font-display);font-size:2.1rem;line-height:1.15;font-weight
 
 section.final{align-items:flex-start;padding-top:0;min-height:105vh}
 .final .card{position:sticky;top:5vh;margin:0 auto}
+@media (min-width:761px){.final .card{margin:0}} /* same column as the other cards */
 .spacer{height:15vh}
 #welcome{min-height:100vh;min-height:100svh}
 
