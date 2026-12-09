@@ -3,11 +3,16 @@
   --font-body:'Montserrat',system-ui,sans-serif;
   --font-display:'Playfair Display',serif;
   --font-hindi:'Tiro Devanagari Hindi',serif;
+  /* brand colours: ONE navy for every page (menu pill, buttons, pills, links). Change it here only. */
+  --navy:#1f2a44;
+  --navy-hover:color-mix(in srgb,var(--navy) 82%,#fff);
+  --navy-soft:color-mix(in srgb,var(--navy) 8%,transparent);   /* hover tint */
+  --navy-shadow:color-mix(in srgb,var(--navy) 28%,transparent);
   /* invitation (index.html) */
-  --ink:#2a2f45; --muted:#6f6a7a; --gold:#b8913f; --gold-l:#e6cf98; --rose:#b56576; --navy:#1f2a44;
+  --ink:#2a2f45; --muted:#6f6a7a; --gold:#b8913f; --gold-l:#e6cf98; --rose:#b56576;
   --card:rgba(255,251,244,.9);
   /* menu */
-  --nav-ink:#141a33; --nav-active:#1f2a44; --nav-bg:rgba(255,253,247,.82);
+  --nav-ink:#141a33; --nav-active:var(--navy); --nav-bg:rgba(255,253,247,.82);
   /* text over the scene: day / night */
   --day-fg:#141a33; --day-fg2:#262d4f; --day-acc:#6b4700; --day-glow:rgba(255,255,255,.85);
   --night-fg:#fff8ec; --night-fg2:#f1e6d2; --night-acc:#f3d48a; --night-glow:rgba(6,16,50,.85);
@@ -18,8 +23,8 @@
 }
 /* content pages (story, events, travel, rsvp) */
 body.page{
-  --ink:#141a33; --muted:#3a4166; --gold:#b07a5a; --navy:#4a5788; --card:rgba(255,253,247,.88);
-  --nav-ink:var(--ink); --nav-active:var(--navy);
+  --ink:#141a33; --muted:#3a4166; --gold:#b07a5a; --card:rgba(255,253,247,.88);
+  --nav-ink:var(--ink);
   --page-sky:linear-gradient(#a9d8f5 0%,#c9e7f8 45%,#fdf1e6 80%);
-  --meadow:url("../assets/scene/land-day.webp?v=1796807939");
+  --meadow:url("../assets/scene/land-day.webp?v=1796808205");
 }

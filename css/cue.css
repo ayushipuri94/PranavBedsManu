@@ -3,7 +3,7 @@
 .cue{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));z-index:60;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
   padding:.75rem 1.3rem;border-radius:999px;background:rgba(255,253,247,.96);color:var(--navy);text-decoration:none;cursor:pointer;
   font-family:var(--font-body);font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;
-  box-shadow:0 8px 24px rgba(31,42,68,.28);opacity:0;pointer-events:none;transform:translate(-50%,16px);transition:opacity .35s,transform .35s}
+  box-shadow:0 8px 24px var(--navy-shadow);opacity:0;pointer-events:none;transform:translate(-50%,16px);transition:opacity .35s,transform .35s}
 .cue.on{opacity:1;pointer-events:auto;transform:translate(-50%,0);animation:cue-bounce 1.6s ease-in-out .4s infinite}
 .cue[data-mode="mid"]{width:44px;height:44px;padding:0;background:rgba(255,253,247,.88)}
 .cue[data-mode="end"]{background:var(--navy);color:#fff}

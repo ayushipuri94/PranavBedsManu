@@ -4,7 +4,7 @@
   border-radius:999px;padding:.3rem;box-shadow:0 6px 24px rgba(20,40,80,.15);overflow-x:auto;max-width:100%;scrollbar-width:none}
 .nav .in::-webkit-scrollbar{display:none}
 .nav a{white-space:nowrap;text-decoration:none;color:var(--nav-ink);font-weight:600;font-size:.82rem;padding:.5rem .9rem;border-radius:999px}
-.nav a:hover{background:rgba(31,42,68,.08)}
+.nav a:hover{background:var(--navy-soft)}
 .nav a.on{background:var(--nav-active);color:#fff}
 @media (max-width:640px){.nav a{font-size:.78rem;padding:.45rem .7rem}.wrap{padding-top:5.5rem}}
 @media (max-width:389px){.nav{padding:.6rem .35rem}.nav .in{gap:0;padding:.25rem}.nav a{font-size:clamp(.66rem,3.3vw,.74rem);padding:.45rem clamp(.4rem,2.2vw,.6rem)}}

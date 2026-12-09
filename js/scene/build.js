@@ -1,7 +1,7 @@
 // Builds the animated stage's DOM from the scene config.
 // Nothing here knows about timing; it only creates elements.
-import { BACKDROP, SPRITES } from "../config/scene.js?v=1796807939";
-import { asset, pctBox, html, raw } from "../lib/dom.js?v=1796807939";
+import { BACKDROP, SPRITES } from "../config/scene.js?v=1796808205";
+import { asset, pctBox, html, raw } from "../lib/dom.js?v=1796808205";
 
 const img = (src, attrs = "") => `<img src="${asset(src)}" alt=""${attrs}>`;
 

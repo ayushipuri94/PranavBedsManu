@@ -1,5 +1,5 @@
 // DOM helpers: element lookup, safe HTML templating and asset URLs.
-import { VERSION } from "../version.js?v=1796807939";
+import { VERSION } from "../version.js?v=1796808205";
 
 export const $ = (id) => document.getElementById(id);
 

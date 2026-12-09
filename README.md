@@ -11,7 +11,7 @@ Live at **https://ayushipuri94.github.io/PranavBedsManu/**. It's a plain static 
 | Story chapters, Travel sections, RSVP labels, RSVP Google Sheet URL, RSVP deadline | `js/config/pages.js` |
 | Scroll pacing (when sunset/night/landing/hug happen), sky colours, flight path, motion | `js/config/motion.js` |
 | Which images are used and where they sit (clouds, heads, propeller…) | `js/config/scene.js` |
-| Colours, fonts | `css/tokens.css` |
+| Colours, fonts (one brand navy `--navy` drives every pill, button and highlight on all pages) | `css/tokens.css` |
 
 Text in `[brackets]` is still a placeholder.
 

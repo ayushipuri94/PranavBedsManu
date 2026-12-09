@@ -28,7 +28,7 @@ a{color:var(--navy)}
 
 .btn{display:inline-block;padding:.75rem 1.4rem;border-radius:999px;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;
   letter-spacing:.06em;text-transform:uppercase;font-size:.82rem;border:0;cursor:pointer}
-.btn:hover{background:#33406a}
+.btn:hover{background:var(--navy-hover)}
 .btn.ghost{background:transparent;color:var(--navy);border:2px solid var(--navy)}
 .btn .ico{width:1.15em;height:1.15em;margin-right:.45em;vertical-align:-.2em}
 .btn-activity{background:#fc5200}

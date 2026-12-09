@@ -1,6 +1,6 @@
 // Top menu shared by every page. Highlights the current page.
-import { NAV } from "../config/wedding.js?v=1796807939";
-import { html, raw } from "../lib/dom.js?v=1796807939";
+import { NAV } from "../config/wedding.js?v=1796808205";
+import { html, raw } from "../lib/dom.js?v=1796808205";
 
 // "story.html", "/story" and "/story/" are the same page (hosts like Cloudflare drop the .html);
 // "/" is the invite page.
