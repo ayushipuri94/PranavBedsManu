@@ -53,18 +53,20 @@ export const TRAVEL = {
 export const RSVP = {
   kicker: "Check-in counter",
   title: "RSVP",
-  deadline: "[date]",
-  // WhatsApp number that receives replies: country code + number, no "+" or spaces, e.g. "919812345678"
-  whatsapp: "",
+  deadline: "20th December",
+  // Google Sheet that receives replies: paste the Apps Script "Web app" URL here
+  // (setup steps are at the top of tools/rsvp-sheet.gs)
+  sheetUrl: "",
   labels: {
     name: "Your name(s)", namePlaceholder: "e.g. Riya & Arjun Sharma",
+    phone: "Phone number (so we can coordinate)", phonePlaceholder: "e.g. +91 98123 45678",
     coming: "Will you be boarding?", yes: "Yes, joyfully!", no: "Sadly, can't make it",
     guests: "Number of guests", events: "Which events?",
-    diet: "Dietary needs (optional)", dietPlaceholder: "Vegetarian, Jain, allergies…",
     note: "A note for the couple (optional)",
-    send: "Send RSVP on WhatsApp", sendDisabled: "RSVP opens soon",
-    help: "This opens WhatsApp with your answers filled in. Just hit send.",
-    todo: "Set the WhatsApp number that should receive RSVPs (js/config/pages.js → RSVP.whatsapp).",
+    send: "Send RSVP", sending: "Sending…", sendDisabled: "RSVP opens soon",
+    done: "Thank you! Your RSVP is in. We'll be in touch on your phone to coordinate.",
+    failed: "Something went wrong. Please try again in a moment.",
+    todo: "Paste the Google Sheet web-app URL into js/config/pages.js → RSVP.sheetUrl (see tools/rsvp-sheet.gs).",
   },
   maxGuests: 10,
 };

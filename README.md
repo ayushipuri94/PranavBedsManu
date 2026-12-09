@@ -8,7 +8,7 @@ Live at **https://ayushipuri94.github.io/PranavBedsManu/**. It's a plain static 
 |---|---|
 | Names, parents, dates, venue, invitation wording, menu, tab titles, link-preview text | `js/config/wedding.js` |
 | Days, events, times, dress codes (invitation boarding passes, Events page **and** RSVP checkboxes) | `js/config/events.js` |
-| Story chapters, Travel sections, RSVP labels, WhatsApp number, RSVP deadline | `js/config/pages.js` |
+| Story chapters, Travel sections, RSVP labels, RSVP Google Sheet URL, RSVP deadline | `js/config/pages.js` |
 | Scroll pacing (when sunset/night/landing/hug happen), sky colours, flight path, motion | `js/config/motion.js` |
 | Which images are used and where they sit (clouds, heads, propeller…) | `js/config/scene.js` |
 | Colours, fonts | `css/tokens.css` |
@@ -19,7 +19,7 @@ Text in `[brackets]` is still a placeholder.
 - *Add an event:* add `{ time, name, dress, note }` to a day in `events.js`. It appears on the invitation, the Events page and the RSVP form.
 - *Add a day:* add a new object to `DAYS`. A new boarding pass ("Leg IV") is created automatically.
 - *Story photo:* put the file in `assets/story/` and set `photo: "first-date.jpg"` on that chapter.
-- *Turn on RSVPs:* set `RSVP.whatsapp` in `pages.js` (country code + number, e.g. `"919812345678"`).
+- *Turn on RSVPs:* follow the steps at the top of `tools/rsvp-sheet.gs`, then paste the web-app URL into `RSVP.sheetUrl` in `pages.js`. Each RSVP becomes a row in your Google Sheet (download as .xlsx anytime).
 
 ## Publishing a change
 
