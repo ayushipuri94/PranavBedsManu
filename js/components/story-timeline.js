@@ -1,7 +1,7 @@
 // Story page: a vertical "flight log" timeline of chapters.
-import { STORY } from "../config/pages.js?v=1796805381";
-import { html, raw, asset } from "../lib/dom.js?v=1796805381";
-import { pageHero } from "./page-hero.js?v=1796805381";
+import { STORY } from "../config/pages.js?v=1796805603";
+import { html, raw, asset } from "../lib/dom.js?v=1796805603";
+import { pageHero } from "./page-hero.js?v=1796805603";
 
 // focus: which part to keep when cropped; ratio: photo shape, e.g. "4/3" for a wide shot (default 4/5)
 const style = (c) => {

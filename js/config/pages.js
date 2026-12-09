@@ -28,7 +28,7 @@ export const STORY = {
 export const TRAVEL = {
   kicker: "Flight information",
   title: "How to get there",
-  sub: "By road, air or rail to Suraburdi Meadows, Nagpur",
+  sub: "By road, rail or air, or even running or cycling, to Suraburdi Meadows, Nagpur",
   sections: [
     { kicker: "Destination", heading: "Suraburdi Meadows",
       text: "A lakeside resort on the Nagpur–Amravati highway, about 13 km from Nagpur city. All celebrations happen here.",
