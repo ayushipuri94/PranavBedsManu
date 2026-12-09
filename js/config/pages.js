@@ -39,7 +39,7 @@ export const TRAVEL = {
       // a link with an empty href is hidden until it's filled in
       links: [
         { label: "Pranav's Strava", href: "https://www.strava.com/athletes/13528231", style: "activity" },
-        { label: "Manu's Strava", href: "", style: "activity" },
+        { label: "Manu's Strava", href: "https://www.strava.com/athletes/140738369", style: "activity" },
       ] },
     { kicker: "By air", heading: "Dr. Babasaheb Ambedkar International Airport (NAG)",
       text: "Nagpur's airport is in Sonegaon, about 8 km southwest of the city centre, with direct flights from most major Indian cities. From the airport, take a cab to the venue." },
