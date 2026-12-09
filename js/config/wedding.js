@@ -33,7 +33,7 @@ export const mapsUrl = () =>
 // Copy for the scrolling invitation (index.html), top to bottom.
 export const INVITE = {
   welcome: {
-    tag: "Flight 6E 2201 \u00a0·\u00a0 Now Boarding",
+    tag: "Flight 6E \u00a0·\u00a0 Now Boarding",
     title: "Welcome aboard",
     lead: "You are invited to the wedding of",
     hint: "Scroll to take off",

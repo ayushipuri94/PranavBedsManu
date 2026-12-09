@@ -1,6 +1,6 @@
 // Top menu shared by every page. Highlights the current page.
-import { NAV } from "../config/wedding.js?v=1796803745";
-import { html } from "../lib/dom.js?v=1796803745";
+import { NAV } from "../config/wedding.js?v=1796803838";
+import { html } from "../lib/dom.js?v=1796803838";
 
 export function renderNav(target = document.querySelector("[data-nav]")) {
   const here = location.pathname.split("/").pop() || "index.html";
