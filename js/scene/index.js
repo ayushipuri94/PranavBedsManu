@@ -1,14 +1,14 @@
 // The animated invitation scene: builds the stage, then runs one
 // animation loop that hands the shared state to each module.
-import { MOTION as M } from "../config/motion.js?v=1796802758";
-import { clamp } from "../lib/math.js?v=1796802758";
-import { $ } from "../lib/dom.js?v=1796802758";
-import { buildStage } from "./build.js?v=1796802758";
-import { layout } from "./layout.js?v=1796802758";
-import { createSky } from "./sky.js?v=1796802758";
-import { createClouds } from "./clouds.js?v=1796802758";
-import { createPlane } from "./plane.js?v=1796802758";
-import { createCharacters } from "./characters.js?v=1796802758";
+import { MOTION as M } from "../config/motion.js?v=1796802801";
+import { clamp } from "../lib/math.js?v=1796802801";
+import { $ } from "../lib/dom.js?v=1796802801";
+import { buildStage } from "./build.js?v=1796802801";
+import { layout } from "./layout.js?v=1796802801";
+import { createSky } from "./sky.js?v=1796802801";
+import { createClouds } from "./clouds.js?v=1796802801";
+import { createPlane } from "./plane.js?v=1796802801";
+import { createCharacters } from "./characters.js?v=1796802801";
 
 export function startScene() {
   buildStage($("stage"));

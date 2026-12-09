@@ -28,7 +28,9 @@ function metaFor(page) {
   if (page === "index.html") {
     tags.push(`<meta property="og:title" content="${esc(SHARE.title)}">`,
       `<meta property="og:description" content="${esc(SHARE.text)}">`,
-      `<meta property="og:image" content="${SHARE.image}?v=${VERSION}">`);
+      `<meta property="og:image" content="${SHARE.url ?? ""}${SHARE.image}?v=${VERSION}">`,
+      ...(SHARE.url ? [`<meta property="og:url" content="${SHARE.url}">`, `<meta property="og:type" content="website">`,
+        `<meta name="twitter:card" content="summary_large_image">`] : []));
   }
   return tags.join("\n");
 }

@@ -69,5 +69,7 @@ export const SHARE = {
   description: "Welcome aboard! You are invited to the wedding of Manu & Pranav · 22–24 January 2027 · Suraburdi Meadows, Nagpur",
   title: "Welcome aboard! Manu & Pranav are getting married",
   text: "22–24 January 2027 · Suraburdi Meadows, Nagpur. Tap to board.",
-  image: "assets/scene/share-preview.webp",
+  // Where the site lives (link previews need the full address). End with "/".
+  url: "https://pranavwedsmanu.pages.dev/",
+  image: "assets/scene/share-preview.jpg",
 };
