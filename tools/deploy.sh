@@ -4,6 +4,7 @@
 # Run `node tools/release.mjs` first so every link has a fresh ?v= version.
 set -euo pipefail
 cd "$(dirname "$0")/.."
+export WRANGLER_HOME="$(mktemp -d)"
 OUT=$(mktemp -d)
 git archive HEAD | tar -x -C "$OUT"
 rm -rf "$OUT/tools" "$OUT/README.md" "$OUT/.nojekyll"
