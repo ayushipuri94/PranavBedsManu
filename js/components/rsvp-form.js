@@ -1,15 +1,19 @@
 // RSVP form: the fields guests fill in. Sending lives in rsvp-submit.js.
-import { RSVP } from "../config/pages.js?v=1796808592";
-import { DAYS } from "../config/events.js?v=1796808592";
-import { html, raw } from "../lib/dom.js?v=1796808592";
-import { pageHero, todo } from "./page-hero.js?v=1796808592";
+import { RSVP } from "../config/pages.js?v=1796834802";
+import { DAYS } from "../config/events.js?v=1796834802";
+import { html, raw } from "../lib/dom.js?v=1796834802";
+import { pageHero, todo } from "./page-hero.js?v=1796834802";
 
 const L = RSVP.labels;
-export const rsvpEvents = () => DAYS.flatMap((d) => d.events).filter((e) => e.rsvp !== false).map((e) => e.name);
+// events guests can RSVP for, with their day (for the "Fri 22 Jan · 8:00 PM" hint)
+const rsvpList = () =>
+  DAYS.flatMap((d) => d.events.map((e) => ({ ...e, day: d }))).filter((e) => e.rsvp !== false);
+export const rsvpEvents = () => rsvpList().map((e) => e.name);
+const when = (e) => `${e.day.weekday.slice(0, 3)} ${e.day.day} ${e.day.month[0]}${e.day.month.slice(1).toLowerCase()} · ${e.time}`;
 
 const row = (label, field) => html`<div class="row"><label class="t">${label}</label>${raw(field)}</div>`;
 const choice = (value) => html`<label><input type="radio" name="coming" value="${value}"${raw(value === L.yes ? " required" : "")}><span>${value}</span></label>`;
-const check = (name) => html`<label><input type="checkbox" name="ev" value="${name}" checked> ${name}</label>`;
+const check = (e) => html`<label><input type="checkbox" name="ev" value="${e.name}" checked><span class="nm">${e.name}</span><span class="when">${when(e)}</span></label>`;
 
 export function rsvpForm() {
   const fields = [
@@ -17,7 +21,7 @@ export function rsvpForm() {
     row(L.phone, html`<input type="tel" name="phone" required autocomplete="tel" inputmode="tel" pattern="[\\d\\s\\(\\)\\+\\-]{7,}" placeholder="${L.phonePlaceholder}">`),
     row(L.coming, html`<div class="yn">${[L.yes, L.no].map(choice)}</div>`),
     row(L.guests, html`<input type="number" name="guests" min="1" max="${RSVP.maxGuests}" value="1">`),
-    row(L.events, html`<div class="chk">${rsvpEvents().map(check)}</div>`),
+    row(L.events, html`<div class="chk">${rsvpList().map(check)}</div>`),
     row(L.note, `<textarea name="msg" rows="3"></textarea>`),
   ];
   return (

@@ -24,9 +24,9 @@ export const DAYS = [
     weekday: "Saturday", day: "23", month: "JAN", date: "23 January 2027",
     leg: "Cruising altitude",
     events: [
-      { time: "12:00 PM", name: "Carnival & Pool Party", lines: ["Carnival &", "Pool Party"], dress: "Bright & breezy",
+      { time: "11:00 AM", name: "Carnival & Pool Party", lines: ["Carnival &", "Pool Party"], dress: "Bright & breezy",
         note: "Colourful casuals and sunglasses. Bring swimwear for the pool." },
-      { time: "7:00 PM", name: "Reception", dress: "Glam / Indo-western",
+      { time: "7:30 PM", name: "Reception", dress: "Glam / Indo-western",
         note: "Cocktail gowns, sarees, sherwanis or sharp suits." },
     ],
   },

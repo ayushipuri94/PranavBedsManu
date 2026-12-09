@@ -15,3 +15,6 @@ input[type=text],input[type=tel],input[type=number],textarea,select{width:100%;p
 .btn.sent,.btn.sent:hover{background:var(--navy);cursor:default;opacity:1}
 .btn.sent .ico{animation:fly-in .7s cubic-bezier(.2,.8,.3,1.2)}
 @keyframes fly-in{from{transform:translate(-14px,10px) rotate(-20deg);opacity:0}to{transform:none;opacity:1}}
+/* event checkboxes: name on the left, small date + time on the right */
+.chk label .nm{flex:1}
+.chk label .when{font-size:.78rem;font-weight:600;color:var(--muted);white-space:nowrap;text-align:right}

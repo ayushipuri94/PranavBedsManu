@@ -1,7 +1,7 @@
 // Story page.
-import { renderNav } from "../components/nav.js?v=1796808592";
-import { storyTimeline } from "../components/story-timeline.js?v=1796808592";
-import { mount } from "../lib/dom.js?v=1796808592";
+import { renderNav } from "../components/nav.js?v=1796834802";
+import { storyTimeline } from "../components/story-timeline.js?v=1796834802";
+import { mount } from "../lib/dom.js?v=1796834802";
 
 renderNav();
 mount("content", storyTimeline());
