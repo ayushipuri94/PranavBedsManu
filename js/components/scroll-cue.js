@@ -2,13 +2,28 @@
 // Top of page → "Scroll to take off ⌄"; while scrolling → a small ⌄ button that keeps
 // nudging people down; at the end → "RSVP now" link. On wide screens it lines up with
 // the cards' column (the welcome card), not the middle of the screen.
-import { INVITE } from "../config/wedding.js?v=1796806776";
-import { html, raw } from "../lib/dom.js?v=1796806776";
-import { ICONS } from "../lib/icons.js?v=1796806776";
+import { INVITE } from "../config/wedding.js?v=1796807215";
+import { html, raw } from "../lib/dom.js?v=1796807215";
+import { ICONS } from "../lib/icons.js?v=1796807215";
 
 const C = INVITE.cue;
 const TOP = 60;        // px scrolled before the start cue hides
 const END = 0.12;      // last 12% of a screen counts as "the end"
+
+/** Scroll position that puts the next card (below the middle of the screen) in the
+ *  vertical centre of the screen. The last card is sticky, so it just goes to the end. */
+// page position of an element's centre, ignoring the cards' fade-in shift (transforms)
+const pageCentre = (el) => {
+  let top = 0;
+  for (let n = el; n; n = n.offsetParent) top += n.offsetTop;
+  return top + el.offsetHeight / 2;
+};
+const nextStop = () => {
+  const mid = innerHeight / 2, max = document.documentElement.scrollHeight - innerHeight;
+  const cards = [...document.querySelectorAll("main section:not(.final) > .card")];
+  const next = cards.find((c) => pageCentre(c) > scrollY + mid + 40);
+  return next ? Math.min(max, pageCentre(next) - mid) : max;
+};
 
 export function startScrollCue() {
   const el = document.createElement("a");
@@ -46,6 +61,10 @@ export function startScrollCue() {
   addEventListener("load", align);
   document.fonts?.ready.then(align);
   align();
-  el.addEventListener("click", (e) => { if (el.dataset.mode !== "end") { e.preventDefault(); scrollBy({ top: innerHeight * 0.8, behavior: "smooth" }); } });
+  el.addEventListener("click", (e) => {
+    if (el.dataset.mode === "end") return;
+    e.preventDefault();
+    scrollTo({ top: nextStop(), behavior: "smooth" });
+  });
   update();
 }

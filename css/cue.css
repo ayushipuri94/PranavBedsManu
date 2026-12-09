@@ -9,9 +9,12 @@
 .cue[data-mode="end"]{background:var(--navy);color:#fff}
 .cue .ico{width:1.15em;height:1.15em;flex:none}
 .cue[data-mode="mid"] .ico{width:22px;height:22px}
+@keyframes cue-bob{0%,100%{transform:none}50%{transform:translateY(-9px)}}
 @keyframes cue-bounce{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,-9px)}}
 @media (max-width:760px){
-  .cue{left:50%!important}
+  /* phones: centred by the browser itself (no left/translate maths), only bounces vertically */
+  .cue{left:0!important;right:0;margin:0 auto;width:max-content;transform:translateY(16px)}
+  .cue.on{transform:none;animation-name:cue-bob}
   .cue{font-size:.66rem;letter-spacing:.12em;padding:.55rem .95rem;gap:.35rem;bottom:calc(14px + env(safe-area-inset-bottom))}
   .cue[data-mode="mid"]{width:38px;height:38px}
   .cue[data-mode="mid"] .ico{width:19px;height:19px}

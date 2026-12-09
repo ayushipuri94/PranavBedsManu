@@ -55,9 +55,9 @@ export const INVITE = {
   countdown: {
     tag: "Departure in",
     units: ["Days", "Hrs", "Min", "Sec"],
-    note: "Fasten your seatbelts, it's going to be a beautiful journey.",
+    note: "So fasten your seatbelts, bring your smiles and get ready for a celebration to remember!",
   },
-  final: { tag: "Landed safely", note: "…into forever. We can't wait to celebrate with you." },
+  final: { tag: "Landed safely", note: "…into forever. We can’t wait to have you on board!" },
 };
 
 // Top menu, shared by every page.

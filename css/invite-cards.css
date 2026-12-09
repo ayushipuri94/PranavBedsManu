@@ -20,13 +20,13 @@ body.dark{--fg:var(--night-fg);--fg2:var(--night-fg2);--acc:var(--night-acc);--g
 .with{font-weight:600;margin:.1rem 0;letter-spacing:.1em}
 
 /* boarding pass (one per day) */
-.pass{display:flex;margin-top:1rem;text-align:left;border:1px solid color-mix(in srgb,var(--fg) 35%,transparent)}
+.pass{display:flex;max-width:100%;margin-top:1rem;text-align:left;border:1px solid color-mix(in srgb,var(--fg) 35%,transparent)}
 .pass .stub{color:var(--fg);padding:1rem .9rem;display:flex;flex-direction:column;justify-content:center;align-items:center;min-width:86px;
   position:relative;text-align:center;border-right:1px dashed color-mix(in srgb,var(--fg) 45%,transparent)}
 .pass .stub .d{font-family:var(--font-display);font-size:2.3rem;font-weight:800;line-height:1}
 .pass .stub .m{font-size:.8rem;font-weight:700;letter-spacing:.18em}
 .pass .stub .w{font-size:.82rem;font-weight:500;opacity:.85;margin-top:.15rem}
-.pass .body{padding:.8rem 1.1rem;flex:1}
+.pass .body{padding:.8rem 1.1rem;flex:1;min-width:0}
 .pass .row{display:flex;justify-content:space-between;align-items:baseline;gap:.8rem;padding:.4rem 0}
 .pass .row + .row{border-top:1px dashed color-mix(in srgb,var(--fg) 30%,transparent)}
 .pass .ev{font-weight:700;font-size:1.15rem;color:var(--fg)}

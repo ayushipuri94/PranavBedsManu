@@ -1,6 +1,7 @@
 /* Content pages (story, events, travel, rsvp): layout, type, cards, buttons. */
 *{box-sizing:border-box;margin:0;padding:0}
 html{font-size:clamp(16px,1.05vw,20px)}
+html,body{overflow-x:clip}
 body{font-family:var(--font-body);color:var(--ink);line-height:1.55;min-height:100vh;background:var(--page-sky) fixed}
 /* the meadow painting along the bottom of every page */
 body::after{content:"";filter:saturate(.72) brightness(1.06);position:fixed;left:0;right:0;bottom:0;height:42vh;z-index:-1;

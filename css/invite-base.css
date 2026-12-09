@@ -1,7 +1,7 @@
 /* Invitation page: base layout and typography. */
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{background:#a9d3f0}
-body{font-family:var(--font-body);color:var(--ink);font-size:17px;line-height:1.5;overflow-x:hidden}
+html,body{background:#a9d3f0;overflow-x:clip} /* never wider than the screen, whatever the phone's text size */
+body{font-family:var(--font-body);color:var(--ink);font-size:17px;line-height:1.5;overflow-x:clip}
 .hindi{font-family:var(--font-hindi)}
 
 main{position:relative;z-index:2}
@@ -16,6 +16,8 @@ h2{font-family:var(--font-display);font-size:2.1rem;line-height:1.15;font-weight
 .orn{display:block;margin:1rem auto;width:140px;height:14px;color:var(--gold)}
 .blessing{font-size:1.05rem}
 
+/* every card in the middle gets the same space above and below, so gaps are even (tall or short) */
+main section:not(#welcome):not(.final){min-height:0;padding-top:22vh;padding-bottom:22vh}
 section.final{align-items:flex-start;padding-top:0;min-height:105vh}
 .final .card{position:sticky;top:5vh;margin:0 auto}
 @media (min-width:761px){.final .card{margin:0}} /* same column as the other cards */
