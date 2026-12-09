@@ -1,0 +1,12 @@
+/* "A note to our passengers" card: bigger and wider on desktop (phones unchanged). */
+@media (min-width:761px){
+  .note .card{max-width:min(640px,44vw)}
+  .note .blessing{font-size:clamp(1.15rem,1.3vw,1.6rem)}
+  .note .tag{font-size:clamp(.9rem,.95vw,1.15rem)}
+  .note .lead{font-size:clamp(1.3rem,1.55vw,2rem);line-height:1.45}
+  .note .lead-line + .lead-line{margin-top:.7rem}
+  .note .person{margin:1rem 0}
+  .note .person .nm{font-size:clamp(2.5rem,3.1vw,4rem)}
+  .note .person .par{font-size:clamp(1.1rem,1.2vw,1.5rem)}
+  .note .with{font-size:clamp(1.05rem,1.15vw,1.4rem)}
+}
