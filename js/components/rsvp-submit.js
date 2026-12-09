@@ -1,22 +1,29 @@
 // RSVP sending: posts the answers to the Google Sheet web app (RSVP.sheetUrl).
-import { RSVP } from "../config/pages.js?v=1796804353";
+// The sheet gets one column per field and one Yes/No column per event (easy to filter).
+import { RSVP } from "../config/pages.js?v=1796804490";
+import { rsvpEvents } from "./rsvp-form.js?v=1796804490";
 
 const L = RSVP.labels;
+const C = RSVP.columns;
 
-/** Turn the form into the flat record the sheet stores (one row per RSVP). */
-const toRecord = (form) => {
+/** Turn the form into ordered [column, value] pairs — one sheet row. */
+const toRow = (form) => {
   const d = new FormData(form);
-  return {
-    name: d.get("name").trim(), phone: d.get("phone").trim(), coming: d.get("coming"),
-    guests: d.get("coming") === L.yes ? d.get("guests") : "0",
-    events: d.get("coming") === L.yes ? d.getAll("ev").join(", ") : "",
-    note: d.get("msg").trim(),
-  };
+  const coming = d.get("coming") === L.yes;
+  const picked = new Set(d.getAll("ev"));
+  return [
+    [C.name, d.get("name").trim()],
+    [C.phone, d.get("phone").trim()],
+    [C.coming, coming ? "Yes" : "No"],
+    [C.guests, coming ? d.get("guests") : "0"],
+    ...rsvpEvents().map((ev) => [ev, coming && picked.has(ev) ? "Yes" : "No"]),
+    [C.note, d.get("msg").trim()],
+  ];
 };
 
 /** Apps Script web apps don't send CORS headers, so post "no-cors" (fire and forget). */
-const send = (record) =>
-  fetch(RSVP.sheetUrl, { method: "POST", mode: "no-cors", body: new URLSearchParams(record) });
+const send = (row) =>
+  fetch(RSVP.sheetUrl, { method: "POST", mode: "no-cors", body: new URLSearchParams({ row: JSON.stringify(row) }) });
 
 export function wireRsvp(form) {
   const btn = form.querySelector("#send");
@@ -26,7 +33,7 @@ export function wireRsvp(form) {
     if (!RSVP.sheetUrl) { btn.textContent = L.sendDisabled; return; }
     btn.disabled = true; btn.textContent = L.sending; status.textContent = "";
     try {
-      await send(toRecord(form));
+      await send(toRow(form));
       form.querySelectorAll(".row").forEach((r) => (r.hidden = true));
       btn.hidden = true;
       status.textContent = L.done;

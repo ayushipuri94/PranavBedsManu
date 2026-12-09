@@ -58,6 +58,8 @@ export const RSVP = {
   // Google Sheet that receives replies: paste the Apps Script "Web app" URL here
   // (setup steps are at the top of tools/rsvp-sheet.gs)
   sheetUrl: "https://script.google.com/macros/s/AKfycbx4Qam-EVuSOdLuWKYpq2T3Kgc4BjCAmjCX-xpC07yk96TqUS58I35ht3L_xspwhxr5/exec",
+  // Column headings in the Google Sheet (each event also gets its own Yes/No column)
+  columns: { name: "Name", phone: "Phone", coming: "Coming", guests: "Guests", note: "Note" },
   labels: {
     name: "Your name(s)", namePlaceholder: "e.g. Riya & Arjun Sharma",
     phone: "Phone number (so we can coordinate)", phonePlaceholder: "e.g. +91 98123 45678",

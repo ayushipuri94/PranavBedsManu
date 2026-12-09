@@ -1,11 +1,11 @@
 // RSVP form: the fields guests fill in. Sending lives in rsvp-submit.js.
-import { RSVP } from "../config/pages.js?v=1796804353";
-import { DAYS } from "../config/events.js?v=1796804353";
-import { html, raw } from "../lib/dom.js?v=1796804353";
-import { pageHero, todo } from "./page-hero.js?v=1796804353";
+import { RSVP } from "../config/pages.js?v=1796804490";
+import { DAYS } from "../config/events.js?v=1796804490";
+import { html, raw } from "../lib/dom.js?v=1796804490";
+import { pageHero, todo } from "./page-hero.js?v=1796804490";
 
 const L = RSVP.labels;
-const rsvpEvents = () => DAYS.flatMap((d) => d.events).filter((e) => e.rsvp !== false).map((e) => e.name);
+export const rsvpEvents = () => DAYS.flatMap((d) => d.events).filter((e) => e.rsvp !== false).map((e) => e.name);
 
 const row = (label, field) => html`<div class="row"><label class="t">${label}</label>${raw(field)}</div>`;
 const choice = (value) => html`<label><input type="radio" name="coming" value="${value}"${raw(value === L.yes ? " required" : "")}><span>${value}</span></label>`;

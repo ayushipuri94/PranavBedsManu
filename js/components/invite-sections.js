@@ -1,9 +1,9 @@
 // The text cards that scroll over the animated scene on the invitation page.
-import { COUPLE, DATES, VENUE, INVITE, mapsUrl, namesInOrder } from "../config/wedding.js?v=1796804353";
-import { DAYS } from "../config/events.js?v=1796804353";
-import { html, raw } from "../lib/dom.js?v=1796804353";
-import { boardingPass } from "./boarding-pass.js?v=1796804353";
-import { countdownMarkup } from "./countdown.js?v=1796804353";
+import { COUPLE, DATES, VENUE, INVITE, mapsUrl, namesInOrder } from "../config/wedding.js?v=1796804490";
+import { DAYS } from "../config/events.js?v=1796804490";
+import { html, raw } from "../lib/dom.js?v=1796804490";
+import { boardingPass } from "./boarding-pass.js?v=1796804490";
+import { countdownMarkup } from "./countdown.js?v=1796804490";
 
 const ORNAMENT = `<svg class="orn" viewBox="0 0 140 14" fill="none" stroke="currentColor"><path d="M0 7h55M85 7h55"/><path d="M70 1l6 6-6 6-6-6z" fill="currentColor"/></svg>`;
 
