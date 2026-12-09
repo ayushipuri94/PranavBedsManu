@@ -1,4 +1,4 @@
-# Pranav & Manu · Wedding Website
+# Manu & Pranav · Wedding Website
 
 Live at **https://ayushipuri94.github.io/PranavBedsManu/**. It's a plain static site with no build step, hosted on GitHub Pages.
 

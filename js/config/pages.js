@@ -6,7 +6,7 @@
 export const STORY = {
   kicker: "The flight log",
   title: "Our Story",
-  sub: "How Pranav & Manu found each other",
+  sub: "How Manu & Pranav found each other",
   // photo: put an image in assets/story/ and write its file name, e.g. "first-date.jpg"
   // focus: which part of the photo to keep when it's cropped ("50% 30%" = centre, upper third)
   // ratio: photo shape, "4/5" tall (default) or "4/3" for wide shots
@@ -21,7 +21,7 @@ export const STORY = {
     { when: "The question", title: "Sunrise above the clouds", photo: "proposal.webp", focus: "50% 70%",
       text: "If there's one thing Pranav loves, it's an adventure, even if it means throwing the schedule (and Manu's sleep routine) out the window! During their Vietnam trip, he convinced her to take a detour to the little town of Da Lat, only to wake her up at an ungodly hour for a hike in the dark. The mission? Catch the sunrise above the clouds. Despite the sleep deprivation and questionable timing, the view was magical, and Manu said yes before the sun had even fully risen. Turns out, some adventures are worth waking up for!" },
     { when: "Landing · 24 January 2027", title: "Forever begins",
-      text: "Pranav & Manu tie the knot at Suraburdi Meadows, Nagpur, with the people they love most around them." },
+      text: "Manu & Pranav tie the knot at Suraburdi Meadows, Nagpur, with the people they love most around them." },
   ],
 };
 

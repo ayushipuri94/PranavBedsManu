@@ -4,7 +4,7 @@
 // ─────────────────────────────────────────────────────────────
 
 export const COUPLE = {
-  short: "Pranav & Manu",
+  short: "Manu & Pranav",
   groom: { name: "Pranav", parents: "S/o Lucy Pooja & Group Capt Anil Bhagwanani" },
   bride: { name: "Manu", parents: "D/o Swati & Latesh Agrawal" },
   // order the two appear in the welcome and the captain's note
@@ -56,18 +56,18 @@ export const INVITE = {
 // Top menu, shared by every page.
 // title = browser-tab title for that page.
 export const NAV = [
-  { href: "index.html", label: "Invite", title: "Pranav & Manu · Welcome Aboard" },
-  { href: "story.html", label: "Story", title: "Our Story · Pranav & Manu" },
-  { href: "events.html", label: "Events", title: "Events · Pranav & Manu" },
-  { href: "travel.html", label: "Travel", title: "Travel & Stay · Pranav & Manu" },
-  { href: "rsvp.html", label: "RSVP", title: "RSVP · Pranav & Manu" },
+  { href: "index.html", label: "Invite", title: "Manu & Pranav · Welcome Aboard" },
+  { href: "story.html", label: "Story", title: "Our Story · Manu & Pranav" },
+  { href: "events.html", label: "Events", title: "Events · Manu & Pranav" },
+  { href: "travel.html", label: "Travel", title: "Travel & Stay · Manu & Pranav" },
+  { href: "rsvp.html", label: "RSVP", title: "RSVP · Manu & Pranav" },
 ];
 
 // Link preview (WhatsApp, iMessage…) and search description. Written into the
 // HTML <head> by `node tools/release.mjs`, because previews can't run JavaScript.
 export const SHARE = {
-  description: "Welcome aboard! You are invited to the wedding of Pranav & Manu · 22–24 January 2027 · Suraburdi Meadows, Nagpur",
-  title: "Welcome aboard! Pranav & Manu are getting married",
+  description: "Welcome aboard! You are invited to the wedding of Manu & Pranav · 22–24 January 2027 · Suraburdi Meadows, Nagpur",
+  title: "Welcome aboard! Manu & Pranav are getting married",
   text: "22–24 January 2027 · Suraburdi Meadows, Nagpur. Tap to board.",
   image: "assets/scene/share-preview.webp",
 };

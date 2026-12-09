@@ -1,6 +1,6 @@
 /**
  * RSVP → Google Sheet. One-time setup (about 3 minutes):
- *  1. Create a Google Sheet (e.g. "Pranav & Manu RSVPs").
+ *  1. Create a Google Sheet (e.g. "Manu & Pranav RSVPs").
  *  2. Extensions → Apps Script. Delete what's there and paste this whole file. Save.
  *  3. Deploy → New deployment → type "Web app".
  *       Execute as: Me      Who has access: Anyone
