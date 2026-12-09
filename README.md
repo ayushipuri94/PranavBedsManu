@@ -72,3 +72,8 @@ ES modules need a web server (opening the file directly won't work):
 ```bash
 python3 -m http.server 8000   # then open http://localhost:8000
 ```
+
+## Publishing
+The live site is **https://pranavwedsmanu.pages.dev** (Cloudflare Pages, project `pranavwedsmanu`).
+After a change: `node tools/release.mjs`, commit, then `tools/deploy.sh` (needs the Cloudflare token + account id in the environment).
+Or upload the folder by hand: Cloudflare dashboard → Workers & Pages → pranavwedsmanu → Create deployment.
