@@ -74,6 +74,6 @@ python3 -m http.server 8000   # then open http://localhost:8000
 ```
 
 ## Publishing
-The live site is **https://pranavwedsmanu.pages.dev** (Cloudflare Pages, project `pranavwedsmanu`).
+The live site is **https://pranavmanu-takeoff-2027.in** (domain bought on Namecheap, DNS on Cloudflare) served by Cloudflare Pages project `pranavwedsmanu` (also reachable at https://pranavwedsmanu.pages.dev).
 After a change: `node tools/release.mjs`, commit, then `tools/deploy.sh` (needs the Cloudflare token + account id in the environment).
 Or upload the folder by hand: Cloudflare dashboard → Workers & Pages → pranavwedsmanu → Create deployment.

@@ -1,7 +1,7 @@
 // Day → sunset → night: sky gradient, landscape colour layers, sun, moon and stars.
-import { SKY, TIMELINE as T, LAYOUT as L, MOTION as M } from "../config/motion.js?v=1796836439";
-import { clamp, lerp, smoothIn, mixColor } from "../lib/math.js?v=1796836439";
-import { $ } from "../lib/dom.js?v=1796836439";
+import { SKY, TIMELINE as T, LAYOUT as L, MOTION as M } from "../config/motion.js?v=1796888156";
+import { clamp, lerp, smoothIn, mixColor } from "../lib/math.js?v=1796888156";
+import { $ } from "../lib/dom.js?v=1796888156";
 
 /** Sky colour for stop i (0 top, 1 middle, 2 horizon) given sunset k1 and night k2. */
 const skyStop = (k1, k2, i) =>

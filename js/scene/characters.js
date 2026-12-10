@@ -1,9 +1,9 @@
 // Manu (waving, watching the plane), Pranav walking over, the hug and the hearts.
-import { MANU, HEART } from "../config/scene.js?v=1796836439";
-import { TIMELINE as T, MOTION as M, LAYOUT as L } from "../config/motion.js?v=1796836439";
-import { clamp, lerp, smoothIn } from "../lib/math.js?v=1796836439";
-import { $ } from "../lib/dom.js?v=1796836439";
-import { flightT } from "./plane.js?v=1796836439";
+import { MANU, HEART } from "../config/scene.js?v=1796888156";
+import { TIMELINE as T, MOTION as M, LAYOUT as L } from "../config/motion.js?v=1796888156";
+import { clamp, lerp, smoothIn } from "../lib/math.js?v=1796888156";
+import { $ } from "../lib/dom.js?v=1796888156";
+import { flightT } from "./plane.js?v=1796888156";
 
 const K = L.marks;
 
