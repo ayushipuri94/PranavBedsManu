@@ -1,4 +1,4 @@
 // RSVP page.
-import { startSubpage } from "../components/page-router.js?v=1796889908";
+import { startSubpage } from "../components/page-router.js?v=1796891416";
 
 startSubpage("rsvp");

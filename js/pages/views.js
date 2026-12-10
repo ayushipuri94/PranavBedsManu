@@ -1,10 +1,10 @@
 // The content pages (everything except the animated invite). Each view says which
 // stylesheet it needs and how to draw itself into <main id="content">.
-import { storyTimeline } from "../components/story-timeline.js?v=1796889908";
-import { eventList, wirePrint } from "../components/event-list.js?v=1796889908";
-import { travelCards } from "../components/travel-cards.js?v=1796889908";
-import { rsvpForm } from "../components/rsvp-form.js?v=1796889908";
-import { wireRsvp } from "../components/rsvp-submit.js?v=1796889908";
+import { storyTimeline } from "../components/story-timeline.js?v=1796891416";
+import { eventList, wirePrint } from "../components/event-list.js?v=1796891416";
+import { travelCards } from "../components/travel-cards.js?v=1796891416";
+import { rsvpForm } from "../components/rsvp-form.js?v=1796891416";
+import { wireRsvp } from "../components/rsvp-submit.js?v=1796891416";
 
 export const VIEWS = {
   story: { css: "page-story", render: (main) => { main.innerHTML = storyTimeline(); } },

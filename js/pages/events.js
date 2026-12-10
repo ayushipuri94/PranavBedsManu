@@ -1,4 +1,4 @@
 // Events page: the whole schedule on one simple, printable page.
-import { startSubpage } from "../components/page-router.js?v=1796889908";
+import { startSubpage } from "../components/page-router.js?v=1796891416";
 
 startSubpage("events");

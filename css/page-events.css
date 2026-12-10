@@ -6,7 +6,7 @@
 .dayh span{font-weight:700;color:var(--gold);font-size:1.15rem}
 .ev{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;align-items:start}
 .ev .time{font-family:var(--font-display);font-weight:800;font-size:1.45rem;color:var(--navy);line-height:1.2}
-.ev h3{font-size:1.55rem;margin-bottom:.35rem}
+.ev h3{font-size:min(1.55rem,6.4vw);margin-bottom:.35rem}
 .ev .dc{display:inline-block;background:color-mix(in srgb,var(--navy) 7%,#fff);border-radius:999px;padding:.3rem .8rem;font-weight:700;font-size:1rem;margin-bottom:.4rem}
 .ev .dc b{color:var(--gold)}
 .ev p{font-size:1.1rem;color:var(--muted)}
