@@ -1,7 +1,4 @@
 // Events page: the whole schedule on one simple, printable page.
-import { renderNav } from "../components/nav.js?v=1796888156";
-import { eventList, wirePrint } from "../components/event-list.js?v=1796888156";
-import { mount } from "../lib/dom.js?v=1796888156";
+import { startSubpage } from "../components/page-router.js?v=1796889660";
 
-renderNav();
-wirePrint(mount("content", eventList()));
+startSubpage("events");
