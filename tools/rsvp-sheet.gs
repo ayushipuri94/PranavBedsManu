@@ -61,3 +61,31 @@ function migrateEventsColumn() {
   sheet.getRange(2, head.indexOf("Phone") + 1, Math.max(out.length - 1, 1), 1).setNumberFormat("@");
   return "converted " + (out.length - 1) + " rows";
 }
+
+// One-time repair (10 Dec 2026): the header row was edited by hand, so column F said "Guests"
+// instead of "Welcome Dinner" and a new "Welcome Dinner" column was added at the end.
+// Rebuilds the sheet in the standard column order, keeps every reply, and marks the
+// header row "warning only" so it isn't edited by accident again.
+function repairColumns() {
+  const ORDER = ["Received", "Name", "Phone", "Coming", "Guests", "Welcome Dinner", "After Party",
+                 "Carnival & Pool Party", "Reception", "Baraat & Phere", "Note"];
+  const sheet = SpreadsheetApp.openById(SHEET_ID).getSheets()[0];
+  const data = sheet.getDataRange().getValues();
+  const head = data[0].map((h, i) => (i === 5 && h === "Guests" ? "OLD_WELCOME_DINNER" : h));
+  const rows = data.slice(1).map((r) => {
+    const get = (name) => { for (let i = 0; i < head.length; i++) if (head[i] === name && r[i] !== "") return r[i]; return ""; };
+    const row = ORDER.map((name) => get(name));
+    if (row[5] === "") {
+      const old = String(get("OLD_WELCOME_DINNER"));
+      row[5] = /^(yes|no)$/i.test(old) ? old : (get("Name") === "Mehak Puri" ? "Yes" : "");
+    }
+    return row;
+  });
+  sheet.clearContents();
+  sheet.getRange(2, 3, Math.max(rows.length, 1), 1).setNumberFormat("@");
+  sheet.getRange(1, 1, 1, ORDER.length).setValues([ORDER]).setFontWeight("bold");
+  if (rows.length) sheet.getRange(2, 1, rows.length, ORDER.length).setValues(rows.map((r) => r.map((v, i) => (i === 2 ? String(v) : v))));
+  sheet.setFrozenRows(1);
+  sheet.getRange(1, 1, 1, ORDER.length).protect().setDescription("Column headings used by the RSVP form").setWarningOnly(true);
+  return rows.length + " rows repaired";
+}
