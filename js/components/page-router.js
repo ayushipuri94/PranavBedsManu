@@ -1,10 +1,10 @@
 // Switch between the content pages (Our Story, Events, Travel, RSVP) without reloading:
 // the menu and meadow stay put, only <main> changes. The invite page still loads normally
 // (it has the animation), and every page still works as a normal link / bookmark.
-import { NAV } from "../config/wedding.js?v=1796889660";
-import { VERSION } from "../version.js?v=1796889660";
-import { renderNav, markActive, pageName } from "./nav.js?v=1796889660";
-import { VIEWS } from "../pages/views.js?v=1796889660";
+import { NAV } from "../config/wedding.js?v=1796889711";
+import { VERSION } from "../version.js?v=1796889711";
+import { renderNav, markActive, pageName } from "./nav.js?v=1796889711";
+import { VIEWS } from "../pages/views.js?v=1796889711";
 
 const main = () => document.getElementById("content");
 const titleOf = (name) => NAV.find((p) => pageName(p.href) === name)?.title ?? document.title;
